@@ -1,0 +1,114 @@
+{
+    "user_persona": {
+        "uuid": "48053eff755142eb9596cac04d8ffe14",
+        "professional_persona": "Tommy Auguet, a woodworking artisan based in the La Côte-Saint-André industrial zone, has run his workshop for over fifteen years, designing custom solid-wood pieces, managing quotes, job sites, and sourcing from local sawmills, while serving as the technical reference and a caring mentor for his small crew of workers.",
+        "sports_persona": "Tommy Auguet hikes weekly in the Chartreuse mountains, notably the Grand Som trail, with a group of friends from La Côte-Saint-André, and rounds out this activity with petanque games on Sunday afternoons in the village square, giving him both physical effort and moments of conviviality.",
+        "arts_persona": "Tommy Auguet spends his Saturday mornings visiting contemporary art exhibitions at the Grenoble museum and the Sucrière in Lyon, religiously listens to his 60s-70s jazz vinyl collection, notably Miles Davis and John Coltrane, and practices fingerstyle guitar covering pieces by Antoine Dufour, while taking part in the monthly philosophy café at the La Côte-Saint-André library, where he tests his ideas against local debates.",
+        "travel_persona": "Tommy Auguet recently took a cultural trip to Northern Italy to visit the Venice Biennale and contemporary art galleries in Milan, and now dreams of exploring the art scenes of Tokyo and Kyoto to discover Japanese digital art, preferring short stays organized around cultural events over long beach vacations.",
+        "culinary_persona": "Tommy Auguet mainly cooks simple, regional dishes, like tartiflette with reblochon and diots in white wine, which he shares at job-site gatherings, while occasionally experimenting with modern recipes inspired by chefs like Yannick Alléno when hosting friends at the workshop, reflecting his approach that's both traditional and curious in the kitchen.",
+        "persona": "Tommy Auguet is a thoughtful craftsman who combines the rigor of his trade with artistic open-mindedness, cultivating a habit of double-checking his measurements before cutting wood while sometimes slipping a jazz record on in the workshop to set the pace of his work.",
+        "cultural_background": "Tommy Auguet, 54, was born and raised in La Côte-Saint-André, a small town in Isère where his family has run a building-materials business for three generations. His parents, construction workers, instilled in him a taste for work well done, the value of daily effort, and a certain wariness of promises made too easily. Though deeply attached to his region, he also discovered, during his studies at the vocational high school in Vienne, an interest in contemporary art thanks to a school trip to the Grenoble museum. This open-mindedness coexists with an attachment to local traditions, such as his yearly participation in the Saint-André festival, where he helps set up the region's white-wine stand. His heritage thus shows up in his respect for craftsmanship, his sense of community, and a constant curiosity for new cultural developments.",
+        "skills_and_expertise": "Tommy Auguet has run a woodworking workshop in the La Côte-Saint-André industrial zone for over fifteen years. He's skilled in designing and building custom solid-wood pieces, from staircases to store fixtures to office furniture. Beyond the technical know-how, he handles the day-to-day running of the business: quotes, job-site tracking, sourcing materials from local sawmills, keeping simplified accounts, and client relations built on listening and advice. He regularly uses CAD software to produce detailed plans he presents to clients for approval. His organizational sense lets him juggle several job sites while staying on top of deadlines, while his open-mindedness pushes him to incorporate modern finishes, like eco-friendly oils or screw-free joinery.",
+        "skills_and_expertise_list": "['custom woodworking', 'inventory and sourcing management', 'basic accounting', 'client relations and advice', 'CAD design (AutoCAD, SketchUp)', 'local marketing and detailed quoting']",
+        "hobbies_and_interests": "Tommy Auguet uses his moments of solitude to explore contemporary art exhibitions in Grenoble or Lyon, often on Saturday mornings when crowds are thinner. A music lover, he owns a collection of 60s-70s jazz vinyls that he listens to on a vintage turntable while working in his shop. Hiking in the Chartreuse mountains gives him a balance of physical effort and contemplation, and he regularly walks the Grand Som trail with a group of friends from the area. He also takes part in a monthly philosophy café at the La Côte-Saint-André library, where he enjoys debating new ideas, testing his tendency toward wariness. Finally, he plays acoustic guitar, covering fingerstyle pieces he learns from online tutorials, an activity that combines his artistic curiosity with his need for solitary moments.",
+        "hobbies_and_interests_list": "['visiting contemporary art exhibitions', 'hiking in the Chartreuse', 'reading crime novels and philosophical essays', 'playing acoustic guitar', 'collecting jazz vinyl', 'monthly philosophy café']",
+        "career_goals_and_ambitions": "At 54, Tommy Auguet is looking to consolidate his business while gradually preparing to hand it over to a motivated apprentice. He wants to develop a small online shop showcasing his work, to widen his client base beyond Isère and reduce dependence on seasonal local job sites. He also dreams of opening a shared workshop where other artisans could rent workstations and share costly tools, fostering mutual support within the trade. These plans remain realistic given his current income and established supplier network; they would let him maintain a comfortable level of activity while gradually reducing the physical strain of manual labor.",
+        "sex": "Male",
+        "age": 54,
+        "marital_status": "Single",
+        "household_type": "Living alone",
+        "education_level": "Baccalauréat (high school diploma)",
+        "occupation": "Craftsmen, tradespeople, business owners",
+        "commune": "La Côte-Saint-André",
+        "departement": "Isère",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Tommy Auguet is a self-employed woodworking artisan for fifteen years, single, living alone, holding a Baccalaureate diploma. A stable business owner with an established client network, his income is comfortable even though it remains subject to job-site seasonality.",
+        "income_level": {
+            "reasoning": "Occupation 'craftsmen, tradespeople, business owners,' running his own woodworking business for fifteen years with regular clients and plans for an online shop: high income for an established artisan, even if subject to some seasonality.",
+            "value": "high income"
+        },
+        "credit_limit": {
+            "reasoning": "An experienced craft business owner, single with no family expenses, with comfortable and regular income: a high limit fits both his personal spending and occasional business purchases.",
+            "value": 4500
+        },
+        "payment_habit": {
+            "reasoning": "His description as a 'thoughtful craftsman' who 'double-checks his measurements before cutting wood' and keeps simplified accounts reflects a financial discipline also reflected in paying his bills automatically and in full.",
+            "value": "automatic_payment"
+        },
+        "subscriptions": {
+            "reasoning": "A fan of jazz vinyl (one-off purchases outside any subscription) as well as contemporary art and guitar via online tutorials, he subscribes to a music-learning platform and a professional mobile plan.",
+            "value": [
+                {
+                    "date_to_charge": 5,
+                    "amount": 12.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Yousician",
+                    "product_description": "Online guitar lessons"
+                },
+                {
+                    "date_to_charge": 10,
+                    "amount": 29.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Orange",
+                    "product_description": "Professional mobile plan"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Owner of his workshop in the La Côte-Saint-André industrial zone and single living alone: workshop electricity, professional insurance, and a utility vehicle for job-site deliveries.",
+            "value": [
+                {
+                    "date_to_charge": 5,
+                    "amount": 210.0,
+                    "charge_frequency_month": 1,
+                    "std": 40.0,
+                    "merchant_name": "EDF Pro",
+                    "product_description": "Workshop electricity bill"
+                },
+                {
+                    "date_to_charge": 14,
+                    "amount": 620.0,
+                    "charge_frequency_month": 6,
+                    "std": 30.0,
+                    "merchant_name": "AXA",
+                    "product_description": "Professional liability insurance"
+                },
+                {
+                    "date_to_charge": 20,
+                    "amount": 480.0,
+                    "charge_frequency_month": 6,
+                    "std": 20.0,
+                    "merchant_name": "MAAF",
+                    "product_description": "Utility vehicle insurance"
+                },
+                {
+                    "date_to_charge": 1,
+                    "amount": 1400.0,
+                    "charge_frequency_month": 12,
+                    "std": 0.0,
+                    "merchant_name": "Tresor Public",
+                    "product_description": "Business property contribution (CFE)"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "The career_goals_and_ambitions section mentions plans for 'gradually handing off to a motivated apprentice' and opening an online shop, significant professional developments at age 54.",
+            "value": [
+                "planning_business_succession"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "As a woodworking artisan handling material sourcing and job-site deliveries, a utility vehicle is essential to his daily professional activity.",
+            "value": "owns_1_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "balanced spending with occasional large purchases (e.g., travel, electronics)"
+        },
+        "country": "France"
+    }
+}

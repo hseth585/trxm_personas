@@ -1,0 +1,122 @@
+{
+    "user_persona": {
+        "uuid": "beb99f674164431ebd966e756857601f",
+        "professional_persona": "Epse Janiak is an industrial maintenance technician skilled at reading mechanical blueprints, diagnosing breakdowns, and handling first-level interventions on power tools, who values teamwork and is gradually working toward a team-lead role while staying close to the shop floor.",
+        "sports_persona": "Epse Janiak keeps up moderate physical activity with gentle yoga twice a week and walks along the slag heaps of the former mining basin on her weekly strolls, while occasionally following LOSC (Lille) matches on TV.",
+        "arts_persona": "Epse Janiak feeds her artistic side by regularly attending the temporary exhibitions at the Louvre-Lens, especially those devoted to contemporary artists like Pierre Huyghe or Sophie Calle, while shaping her own creations at the community center's pottery workshop where she explores terracotta textures.",
+        "travel_persona": "Epse Janiak favors getaways close to home, such as weekends in Belgian Flanders to discover local breweries and the markets of Lille, while dreaming of a cultural trip to Japan to visit the gardens of Kyoto and Tokyo's contemporary art museums.",
+        "culinary_persona": "Epse Janiak mostly prepares simple, comforting dishes based on potatoes, seasonal vegetables, and white meat, while enjoying Northern specialties like carbonade flamande at family gatherings, and likes experimenting with light pastry recipes at her pottery workshops, where she sometimes brings her own cakes.",
+        "persona": "Epse Janiak combines working-class rigor with artistic curiosity, with a habit of systematically checking safety labels before every intervention, and a tendency to put off tidying her pottery studio when absorbed in an exhibition.",
+        "cultural_background": "Epse Janiak was born in Bruay-la-Buissière, the daughter of a father who worked thirty years as a machine operator in the old mines of the basin, and a mother who worked in the neighborhood school cafeteria. She grew up in an environment where neighborhood solidarity came naturally, and the ducasse festivals and Friday markets punctuated the year. The values passed down emphasize honest work, financial prudence, and respect for elders, while leaving room for cultural curiosity: her parents regularly took her to see the traveling exhibitions at the Louvre-Lens and listened together to bagpipe music at the November 11th commemorations. This dual anchoring — the working-class heritage of Nord-Pas-de-Calais and openness to the arts — shapes her outlook, where she seeks to combine daily rigor with personal enrichment.",
+        "skills_and_expertise": "Holder of a CAP in industrial maintenance earned through a work-study program at a regional automotive subcontractor, Epse is skilled at reading mechanical blueprints, diagnosing simple breakdowns on assembly lines, and handling first-level interventions on power tools. She knows lockout/tagout procedures, can operate forklifts having passed her CACES R489 category 1 certification, and systematically ensures the use of personal protective equipment. Her field experience has taught her to organize her workstation to limit downtime, communicate clearly with team leads, and spot early signs of wear. She also takes part in internal training on good ergonomic practices, which lets her adjust her movements and prevent musculoskeletal disorders.",
+        "skills_and_expertise_list": "['Reading mechanical blueprints', 'First-level maintenance', 'Use of power tools', 'Compliance with safety rules', 'Teamwork']",
+        "hobbies_and_interests": "In her free time, Epse likes to wander through the temporary exhibitions at the Louvre-Lens, particularly those devoted to regional contemporary art, where she takes time to read the wall labels and chat with the guides. Every month she attends a pottery workshop organized by the city's community center, an activity that lets her work with her hands differently than on the machines and express her artistic sensibility. When she seeks solitude, she takes the trails through the mining basin's slag heaps, observing the flora reclaiming the land while listening to indie folk playlists on her headphones. She also devotes a few hours a week to volunteering at the Accueil Familles in Bruay-la-Buissière, helping organize snacks for neighborhood children. Finally, she practices gentle yoga twice a week in a communal hall, seeking to balance her need for organization with moments of letting go.",
+        "hobbies_and_interests_list": "['Visiting exhibitions at the Louvre-Lens', 'Reading graphic novels', 'Community pottery workshop', 'Hiking on the mining basin slag heaps', 'Gentle yoga practice', 'Volunteering at Accueil Familles in Bruay-la-Buissière']",
+        "career_goals_and_ambitions": "Epse would like to move into a maintenance team-lead role, where she could supervise two or three technicians while continuing to work in the field. To reach this goal, she plans to pursue an accreditation of prior experience (VAE) to obtain a vocational baccalaureate in equipment maintenance, a program she could take in evening classes at the CFA in Béthune. She also wants to obtain the CACES R489 category 3 certification to operate all-terrain forklifts, which would widen her opportunities for assignment on the department's road-work sites. Finally, she hopes to become a volunteer safety representative alongside the staff representative, to put her sense of collective wellbeing into practice.",
+        "sex": "Female",
+        "age": 39,
+        "marital_status": "Civil union (PACS)",
+        "household_type": "Couple with child(ren)",
+        "education_level": "Vocational certificate (CAP/BEP)",
+        "occupation": "Blue-collar workers",
+        "commune": "Bruay-la-Buissière",
+        "departement": "Pas-de-Calais",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Epse Janiak is an industrial maintenance technician in a civil union, living as a couple with children, holding a vocational certificate (CAP). Her stable blue-collar job, her taste for 'financial prudence' inherited from her parents, and her measured lifestyle (yoga, pottery, local hikes) paint the picture of a middle-income household that is cautious and organized about payments.",
+        "income_level": {
+            "reasoning": "Industrial maintenance technician with a CAP, occupation classified as 'blue-collar worker': a stable but modest salary, around the French median wage. The household is a couple with children, which weighs on disposable income.",
+            "value": "med income"
+        },
+        "credit_limit": {
+            "reasoning": "Average income, professional seniority, and a prudent household ('financial prudence' passed down from her parents) justify a moderate card limit, enough for everyday expenses without overexposing the household.",
+            "value": 2200
+        },
+        "payment_habit": {
+            "reasoning": "The text emphasizes her 'working-class rigor' and her habit of 'systematically checking safety labels before every intervention': this meticulousness translates into paying off her balance automatically each month to avoid any incident.",
+            "value": "automatic_payment"
+        },
+        "subscriptions": {
+            "reasoning": "Her hobbies (community pottery, gentle yoga, indie folk playlists) and her occasional following of LOSC (Lille) on TV imply a mobile/internet plan and a music streaming service, plus a TV/sports package to follow the local football club.",
+            "value": [
+                {
+                    "date_to_charge": 5,
+                    "amount": 24.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Orange",
+                    "product_description": "Mobile phone plan"
+                },
+                {
+                    "date_to_charge": 10,
+                    "amount": 9.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Deezer",
+                    "product_description": "Music streaming"
+                },
+                {
+                    "date_to_charge": 3,
+                    "amount": 19.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "beIN Sports",
+                    "product_description": "Sports subscription (LOSC)"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "As a couple with children in the mining basin of Pas-de-Calais, the household pays electricity, a home internet box, home insurance, and property tax if they own a typical regional house.",
+            "value": [
+                {
+                    "date_to_charge": 8,
+                    "amount": 95.0,
+                    "charge_frequency_month": 1,
+                    "std": 20.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Electricity bill"
+                },
+                {
+                    "date_to_charge": 15,
+                    "amount": 34.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Orange",
+                    "product_description": "Home internet box"
+                },
+                {
+                    "date_to_charge": 20,
+                    "amount": 22.0,
+                    "charge_frequency_month": 1,
+                    "std": 3.0,
+                    "merchant_name": "MAIF",
+                    "product_description": "Home insurance"
+                },
+                {
+                    "date_to_charge": 1,
+                    "amount": 620.0,
+                    "charge_frequency_month": 12,
+                    "std": 0.0,
+                    "merchant_name": "Tresor Public",
+                    "product_description": "Property tax"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "The persona explicitly mentions 'couple with child(ren)' as household type, a structuring life event for the budget.",
+            "value": [
+                "has_children_at_home"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "She lives as a couple with children and travels to workshops and hikes outside her immediate neighborhood; a dual-income household with children typically owns a vehicle for daily commutes.",
+            "value": "owns_1_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "budget-conscious and infrequent major purchases"
+        },
+        "country": "France"
+    }
+}

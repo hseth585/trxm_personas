@@ -1,0 +1,242 @@
+[
+    {
+        "event": "It's the holiday season and you need gifts. Options: coworker gift (EUR25), family gift (EUR200), partner gift (EUR700), or suggest a no-gift exchange this year (EUR0).",
+        "probability": 0.109
+    },
+    {
+        "event": "Your anniversary is coming up. Options: a fancy dinner out (EUR180), concert tickets (EUR350), a weekend getaway (EUR900), or a quiet celebration at home (EUR0).",
+        "probability": 0.099
+    },
+    {
+        "event": "You decide to get serious about fitness. Options: home equipment (EUR45), new running shoes (EUR140), a one-year gym membership (EUR480), or start tomorrow (EUR0).",
+        "probability": 0.088
+    },
+    {
+        "event": "You crack your smartphone screen. Options: DIY screen replacement kit (EUR60), third-party repair shop (EUR150), official manufacturer repair (EUR299), or live with the cracks (EUR0).",
+        "probability": 0.077
+    },
+    {
+        "event": "You're invited to a friend's wedding. Options: registry gift (EUR75), a new outfit (EUR150), hotel for the weekend (EUR400), or just give a heartfelt card (EUR0).",
+        "probability": 0.077
+    },
+    {
+        "event": "There's a sale on smart home devices. Options: smart speaker (EUR49.99), lighting kit (EUR129.99), smart thermostat (EUR249.99), or ignore the sale (EUR0).",
+        "probability": 0.066
+    },
+    {
+        "event": "Your headphones break. Options: basic earbuds (EUR29.99), wireless earbuds (EUR79.99), premium headphones (EUR349.99), or use an old pair (EUR0).",
+        "probability": 0.066
+    },
+    {
+        "event": "A new book by your favorite author is out. Options: e-book (EUR14.99), hardcover (EUR28.99), collector's box set (EUR120), or wait for the library version (EUR0).",
+        "probability": 0.055
+    },
+    {
+        "event": "You're hosting a backyard BBQ. Options: small charcoal grill (EUR50), standard gas grill (EUR250), premium grill (EUR600), or just cook indoors (EUR0).",
+        "probability": 0.055
+    },
+    {
+        "event": "A heatwave is forecast for next week. Options: a tower fan (EUR70), a portable AC unit (EUR350), a window AC unit (EUR550), or tough it out (EUR0).",
+        "probability": 0.055
+    },
+    {
+        "event": "Your laptop is getting slow. Options: Chromebook (EUR350), mid-range Windows laptop (EUR750), high-end MacBook (EUR1800), or keep using the old one (EUR0).",
+        "probability": 0.044
+    },
+    {
+        "event": "You get a flat tire. Options: DIY patch kit (EUR40), single tire replacement (EUR220), two new tires (EUR450), or just use the spare for now (EUR0).",
+        "probability": 0.033
+    },
+    {
+        "event": "You receive a last-minute invitation to a formal event. Options: rent an outfit (EUR120), buy a new outfit off the rack (EUR300), buy a designer piece (EUR1100), or politely decline the invitation (EUR0).",
+        "probability": 0.033
+    },
+    {
+        "event": "Your coffee maker breaks. Options: basic drip maker (EUR35), pod machine (EUR150), espresso machine (EUR450), or switch to instant coffee (EUR0).",
+        "probability": 0.033
+    },
+    {
+        "event": "You get inspired to redecorate the living room. Options: new pillows (EUR90), art and a rug (EUR400), new furniture (EUR850), or decide against it (EUR0).",
+        "probability": 0.032
+    },
+    {
+        "event": "You want to learn to play the guitar. Options: online lesson subscription (EUR19.99/mo), beginner guitar pack (EUR199), a month of private lessons (EUR280), or postpone it (EUR0).",
+        "probability": 0.022
+    },
+    {
+        "event": "You decide to get into gardening. Options: a few indoor plants (EUR60), an outdoor raised garden bed kit (EUR180), a small greenhouse (EUR500), or decide you don't have a green thumb (EUR0).",
+        "probability": 0.022
+    },
+    {
+        "event": "A new gaming console is released. Options: digital edition (EUR449.99), standard edition (EUR499.99), bundle (EUR599.99), or decide to wait (EUR0).",
+        "probability": 0.011
+    },
+    {
+        "event": "You're thinking of adopting a pet. Options: shelter adoption fee (EUR150), new pet starter kit (EUR250), initial vet visit (EUR300), or decide now is not the right time (EUR0).",
+        "probability": 0.011
+    },
+    {
+        "event": "A pipe starts leaking under your sink. Options: DIY fix from the hardware store (EUR50), an emergency plumber visit (EUR250), plumber visit plus new faucet (EUR650), or just use a bucket for now (EUR0).",
+        "probability": 0.011
+    },
+    {
+        "event": "Your car's routine maintenance light comes on. Options: oil change (EUR80), oil change with tire rotation (EUR120), full synthetic service with diagnostics (EUR250), or ignore it for now (EUR0).",
+        "probability": 0.095
+    },
+    {
+        "event": "A close friend's birthday is next week. Options: buy a thoughtful gift (EUR50), take them out for a nice dinner (EUR150), organize a group gift and party (EUR300), or just send a heartfelt message (EUR0).",
+        "probability": 0.086
+    },
+    {
+        "event": "You just got a new phone and need a case. Options: basic clear case (EUR15), protective case from a known brand (EUR45), premium leather or specialty case (EUR80), or risk it without a case (EUR0).",
+        "probability": 0.076
+    },
+    {
+        "event": "One of your streaming services announces a price hike. Options: accept the new price (EUR17/mo), downgrade to a plan with ads (EUR11/mo), switch to an annual plan (EUR180/yr), or cancel the subscription (EUR0).",
+        "probability": 0.076
+    },
+    {
+        "event": "An annual software subscription is about to renew. Options: renew for one year (EUR99), upgrade to the professional suite (EUR240), buy a lifetime license if offered (EUR400), or cancel and find a free alternative (EUR0).",
+        "probability": 0.067
+    },
+    {
+        "event": "Your back has been hurting from your work-from-home setup. Options: lumbar support pillow (EUR35), new mid-range ergonomic office chair (EUR250), standing desk converter (EUR400), or just keep using pillows (EUR0).",
+        "probability": 0.067
+    },
+    {
+        "event": "A much-anticipated blockbuster movie is released. Options: stream it at home when available (EUR5.99 rental), go to a standard matinee showing (EUR14), see it in IMAX with popcorn and a drink (EUR35), or wait until it's on a service you own (EUR0).",
+        "probability": 0.057
+    },
+    {
+        "event": "You get an ad for a meal kit delivery service with a big discount. Options: try the trial for one week (EUR40), sign up for a month of meals (EUR280), get the premium gourmet plan (EUR450), or delete the email (EUR0).",
+        "probability": 0.057
+    },
+    {
+        "event": "The weather is perfect for a spontaneous weekend road trip. Options: day trip with gas and food (EUR100), one-night stay in a motel (EUR250), two-night stay in a nice hotel with activities (EUR600), or stay home and relax (EUR0).",
+        "probability": 0.057
+    },
+    {
+        "event": "A charity you support is having a donation drive. Options: small one-time donation (EUR25), become a monthly supporter (EUR30/mo), major gift for a specific project (EUR250), or offer to volunteer your time instead (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "Your yard or garden is looking overgrown. Options: buy new gardening tools and fertilizer (EUR75), rent a power tool like a lawn aerator for the weekend (EUR150), hire a professional landscaping service (EUR400), or let nature take its course (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "You are invited to a child's birthday party. Options: buy a popular toy as a gift (EUR30), give a larger gift like a LEGO set or scooter (EUR75), contribute to a big-ticket item the parents are saving for (EUR150), or have your child make a card (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "You go for a routine dental check-up. Options: just the cleaning covered by insurance (EUR0), cleaning plus a recommended filling (EUR220), a deep cleaning and a new night guard (EUR550), or postpone the follow-up work (EUR0).",
+        "probability": 0.037
+    },
+    {
+        "event": "You are invited to a baby shower. Options: buy a gift from the registry (EUR40), go in on a group gift for a stroller (EUR100), buy a premium baby monitor system (EUR250), or offer to help host the event instead (EUR0).",
+        "probability": 0.037
+    },
+    {
+        "event": "Your yearly eye exam shows your prescription has changed. Options: order new lenses for your current frames (EUR120), get a new pair of glasses from an affordable online retailer (EUR200), buy designer frames from your optometrist (EUR550), or try to get by with your old glasses (EUR0).",
+        "probability": 0.038
+    },
+    {
+        "event": "Your primary wallet is falling apart. Options: a simple, functional wallet (EUR25), a durable leather wallet from a good brand (EUR80), a designer luxury wallet (EUR350), or use a rubber band (EUR0).",
+        "probability": 0.029
+    },
+    {
+        "event": "Your boss suggests an online course to improve your job skills. Options: a single course on Udemy/Coursera (EUR50), a professional certificate program (EUR499), a multi-week intensive bootcamp (EUR2000), or find free tutorials on YouTube (EUR0).",
+        "probability": 0.029
+    },
+    {
+        "event": "You feel your home could be more secure. Options: a video doorbell camera (EUR150), a full DIY security system with sensors (EUR400), professionally monitored security service (EUR60/mo), or just be more diligent about locking doors (EUR0).",
+        "probability": 0.019
+    },
+    {
+        "event": "You decide your old kitchen blender can't handle your smoothie obsession. Options: a new personal-size blender (EUR50), a powerful full-size blender (EUR180), a high-end Vitamix or Blendtec (EUR450), or keep using the old one (EUR0).",
+        "probability": 0.019
+    },
+    {
+        "event": "You notice your passport expires in the next year. Options: standard renewal via an appointment at the mairie (EUR86 in timbre fiscal), expedited renewal via a prefecture appointment service (EUR150), renewal via a third-party agency for convenience (EUR250), or decide you won't travel internationally soon (EUR0).",
+        "probability": 0.01
+    },
+    {
+        "event": "You receive a bill for a doctor's fee that exceeds the standard Securite Sociale reimbursement rate (depassement d'honoraires). Options: pay the excess fee (EUR45), pay for the prescribed medication your mutuelle doesn't fully cover as well (EUR125), pay for follow-up lab work (EUR450), or call your mutuelle to check your reimbursement rights (EUR0).",
+        "probability": 0.095
+    },
+    {
+        "event": "The seasons are changing and you need to update your wardrobe. Options: a few new shirts (EUR90), a new pair of jeans and a sweater (EUR250), a quality winter coat and boots (EUR700), or decide your current clothes are fine (EUR0).",
+        "probability": 0.084
+    },
+    {
+        "event": "You get a 'storage almost full' notification on your phone/computer. Options: upgrade cloud storage for a small monthly fee (EUR2.99/mo), buy an external hard drive (EUR120), subscribe to a family cloud plan (EUR119/yr), or spend time deleting old files (EUR0).",
+        "probability": 0.076
+    },
+    {
+        "event": "Your favorite artist announces a concert in your city. Options: one ticket in the upper section (EUR85), two good seats in the lower section (EUR350), VIP package with merchandise (EUR950), or listen to their albums at home (EUR0).",
+        "probability": 0.067
+    },
+    {
+        "event": "A friend's wedding registry is live. Options: get them a kitchen appliance (EUR100), contribute to their honeymoon fund (EUR250), go in with friends for a large furniture item (EUR800), or offer to help with wedding setup instead of a gift (EUR0).",
+        "probability": 0.067
+    },
+    {
+        "event": "Your semi-annual car insurance premium is due. Options: pay the minimum monthly installment (EUR160), pay the full 6-month premium for a discount (EUR900), increase coverage and pay the new premium (EUR1150), or switch providers after shopping around (EUR0 initial cost).",
+        "probability": 0.067
+    },
+    {
+        "event": "A new skincare product has gone viral online. Options: buy the single viral product (EUR35), purchase the brand's full 'starter kit' (EUR150), invest in a high-tech beauty device from the same brand (EUR550), or dismiss it as hype (EUR0).",
+        "probability": 0.062
+    },
+    {
+        "event": "You see an ad for a curated subscription box that piques your interest. Options: try a single box (EUR25), sign up for a 3-month subscription (EUR70), get the premium annual subscription (EUR250), or close the ad (EUR0).",
+        "probability": 0.057
+    },
+    {
+        "event": "It's a beautiful weekend for a trip to the local farmer's market. Options: just buy some fresh vegetables (EUR20), stock up on artisanal cheese, bread, and jam (EUR75), buy a large, decorative plant and handcrafted pottery (EUR200), or just enjoy the free samples (EUR0).",
+        "probability": 0.057
+    },
+    {
+        "event": "You're tasked with hosting a major holiday dinner this year. Options: ask guests to bring dishes potluck-style (EUR50 for main course), buy all the groceries for a traditional feast (EUR350), get the dinner catered (EUR900), or suggest going to a restaurant instead (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "An ad for an online MasterClass taught by an expert in your field appears. Options: purchase a single class (EUR90), get an annual all-access pass (EUR180), buy passes for your whole team at work (EUR1500), or decide you can learn on your own (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "A new play or musical is getting rave reviews downtown. Options: buy a rush ticket with a partially obstructed view (EUR49), get a standard ticket for a weeknight show (EUR130), purchase premium orchestra seats for a weekend show (EUR380), or wait to see if a movie version is made (EUR0).",
+        "probability": 0.048
+    },
+    {
+        "event": "You decide to finally plan a real vacation. Options: book a long weekend domestic flight (EUR700), book an all-inclusive resort package for a week (EUR2200), book a 10-day multi-city international trip (EUR4500), or opt for a staycation (EUR0).",
+        "probability": 0.038
+    },
+    {
+        "event": "Your pet suddenly becomes ill and needs to see the vet. Options: emergency exam fee (EUR150), exam plus medication and bloodwork (EUR600), emergency surgery and overnight stay (EUR3500), or try to nurse them at home (not recommended, EUR0).",
+        "probability": 0.033
+    },
+    {
+        "event": "You've been sleeping poorly and blame your old mattress. Options: buy a highly-rated mattress-in-a-box (EUR850), purchase a premium mattress with a new bed frame and base (EUR2500), get a luxury adjustable smart bed (EUR5000), or just buy a new mattress topper (EUR150).",
+        "probability": 0.033
+    },
+    {
+        "event": "Your car is making a strange noise and the mechanic gives you bad news. Options: a minor part replacement (EUR450), a major transmission repair (EUR2800), a full engine rebuild (EUR6000), or decide it's time to sell the car as-is (EUR0).",
+        "probability": 0.029
+    },
+    {
+        "event": "Your annual taxe fonciere bill arrives from the Tresor Public. Options: pay in one instalment (EUR1800), pay the full year's amount (EUR3600), set up mensualisation to spread it over the year (EUR0 direct cost today), or contest the assessed value (EUR0).",
+        "probability": 0.029
+    },
+    {
+        "event": "You want a new bicycle for commuting and weekend fitness. Options: a used bike from a local marketplace (EUR150), a solid new hybrid bike from a bike shop (EUR750), a high-end carbon fiber road bike (EUR3200), or fix up the old one in your garage (EUR0).",
+        "probability": 0.029
+    },
+    {
+        "event": "Your old gaming PC can't keep up with new releases. Options: upgrade your graphics card (EUR450), build a new mid-range gaming PC (EUR1500), build a top-of-the-line machine with premium parts (EUR4000), or stick to playing older games (EUR0).",
+        "probability": 0.019
+    },
+    {
+        "event": "Your refrigerator stops cooling. Options: pay a technician's diagnostic fee (EUR120), repair the existing fridge (EUR600), buy a new, reliable mid-range refrigerator (EUR1800), or get a high-end smart fridge with all the features (EUR4200).",
+        "probability": 0.014
+    }
+]

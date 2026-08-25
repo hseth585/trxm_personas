@@ -1,0 +1,106 @@
+{
+    "user_persona": {
+        "uuid": "086652178b4b4dd7a08c8e82421d46e7",
+        "professional_persona": "Max Beaucourt, électrotechnicien chevronné ayant passé plus de trente ans en usine, se définit aujourd’hui comme un formateur et consultant pragmatique qui transmet son expertise en maintenance préventive et amélioration continue auprès des jeunes apprentis du CFA de Mondeville et des artisans du Calvados.",
+        "sports_persona": "Max Beaucourt est un pratiquant régulier de pétanque les jeudis après-midi à Cormelles-le-Royal et un pêcheur passionné de truite dans l’Orne près de Thue-et-Muez, tout en suivant fidèlement les matchs du Stade Malherbe Caen en Ligue 2 avec ses fils.",
+        "arts_persona": "Max Beaucourt consacre ses weekends à la restauration de lampes industrielles des années 1950, qu’il déniche dans les vide-greniers de Caen et qu’il remet en état avec une préférence pour le style Art déco, tout en écoutant régulièrement les chansons de Georges Brassens lors de ses ateliers de bricolage.",
+        "travel_persona": "Max Beaucourt privilégie les escapades courtes en Normandie, sortant sa Peugeot 205 pour pêcher en mer à Ouistreham le week-end ou déguster des huîtres à Courseulles-sur-Mer, tout en rêvant d’une traversée du Mont Saint-Michel à vélo lors d’une future retraite.",
+        "culinary_persona": "Max Beaucourt apprécie une cuisine normande traditionnelle où la teurgoule maison accompagne ses repas du dimanche, tandis qu’il savoure régulièrement des huîtres fraîches achetées sur le port de Courseulles-sur-Mer et un verre de cidre fermier lors de ses parties de pétanque, sans toutefois passer des heures en cuisine au quotidien.",
+        "persona": "Max Beaucourt, bricoleur infatigable et fervent supporter du Stade Malherbe, a la manie de vérifier deux fois chaque boulon avant de serrer et laisse parfois traîner ses outils sur l’établi, rappelant son besoin de contrôle mêlé à une douce désorganisation.",
+        "cultural_background": "Max Beaucourt est né et a grandi dans l’agglomération caennaise, fils d’un ouvrier des chantiers navals et d’une employée de la poste. Dès l’enfance, il a participé aux kermesses du quartier de Venoix, où les familles se retrouvent autour de stands de teurgoule et de cidre fermier. Ses parents lui ont transmis l’importance du travail bien fait, de la ponctualité et de l’entraide voisine, valeurs encore visibles lorsqu’il rend service aux retraités de l’immeuble voisin en portant leurs courses ou en surveillant la rue lors des fêtes de la Saint‑Pierre. Bien que sa lignée soit profondément ancrée dans le Bocage normand, il apprécie aussi les influences venues de la côte – les sorties en bateau à Ouistreham pour pêcher le maquereau, les fêtes de la mer à Courseulles‑sur‑Mer où l’on déguste des huîtres fraîches. Cette double appartenance terrienne et maritime façonne son rapport au quotidien : il cherche la stabilité d’une routine solide tout restant ouvert aux petits plaisirs imprévus que lui offre la région.",
+        "skills_and_expertise": "Max Beaucourt a obtenu un BEP en électrotechnique après son lycée professionnel de Caen, puis a passé plus de trente ans dans une usine de fabrication de composants électroniques située sur la zone industrielle de Hérouville-Saint-Clair. Au fil des années, il est passé de monteur à chef d’équipe, rôle où il a dû allier compétences techniques et gestion de personnel. Il maîtrise la lecture de schémas électriques, le dépannage de cartes à montage en surface, ainsi que la maintenance préventive des lignes d’assemblage. Son expérience lui a permis de former de nouveaux arrivants aux normes de sécurité (ISO 45001) et aux procédures de contrôle qualité, tout en optimisant les temps de cycle grâce à des ajustements pragmatiques du poste de travail. En parallèle, il a suivi des formations continues sur la gestion des stocks informatisée (SAP) et sur les bases de la conduite de projets, ce qui lui permet aujourd’hui d’intervenir comme consultant occasionnel pour des PME cherchant à améliorer leur flux de production.",
+        "skills_and_expertise_list": "['lecture de schémas électriques', 'maintenance préventive', 'formation au sécurité', 'gestion des stocks SAP', 'conduite de projets', 'optimisation de ligne de production']",
+        "hobbies_and_interests": "Max Beaucourt profite de sa sociabilité pour participer régulièrement aux parties de pétanque organisées tous les jeudis après-midi sur la place du marché de Cormelles-le-Royal, où il retrouve ses anciens collègues et des voisins de tous âges. Il est également membre d’un club de belote qui se réunit au bistrot du coin, tournoi auquel il prend part avec un esprit compétitif mais toujours amical. Le week-end, il aime sortir sa vieille Peugeot 205 pour aller pêcher la truite dans l’Orne près de Thue-et-Muez, activité qui lui permet de conjuguer patience et précision. Lorsqu’il reste à domicile, il consacre quelques heures à la rénovation de son petit atelier : il restaure des lampes industrielles des années 50, les remet en état et les revend parfois sur les vide-greniers de Caen. Enfin, il suit assidûment les matchs du Stade Malherbe Caen, qu’il regarde en compagnie de ses fils lors des soirées de ligue 2, célébrant chaque but avec un verre de cidre local.",
+        "hobbies_and_interests_list": "['pétanque', 'belote', 'pêche à la truite', 'restauration de lampes industrielles', 'suivi du Stade Malherbe Caen', 'jardins partagés']",
+        "career_goals_and_ambitions": "À 63 ans, Max Beaucourt envisage progressivement la transition vers la retraite, mais il souhaite rester actif en transmettant son savoir-faire. Il envisage d’animer des ateliers pratiques au sein du CFA de Mondeville, où il pourrait enseigner les bases de l’électrotechnique à de jeunes apprentis en alternance. Par ailleurs, il réfléchit à créer une petite activité de conseil indépendant pour aider les artisans du Calvados à moderniser leurs équipements sans investissement lourd, en s’appuyant sur son expérience de l’amélioration continue. Enfin, il aimerait consacrer davantage de temps à des actions bénévoles, comme les secours populaires locaux ou les jardins partagés de Cormelles-le-Royal, afin de maintenir un lien social solide tout en profitant de sa liberté nouvellement acquise.",
+        "sex": "Homme",
+        "age": 63,
+        "marital_status": "Divorcé(e)",
+        "household_type": "Personne seule",
+        "education_level": "CAP ou BEP",
+        "occupation": "Professions intermédiaires",
+        "commune": "Cormelles-le-Royal",
+        "departement": "Calvados",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Max Beaucourt est un electrotechnicien chevronne devenu formateur/consultant, divorce, vivant seul, diplome d'un CAP/BEP. Sa longue carriere en usine et son activite de consultant occasionnel indiquent un revenu moyen a l'approche de la retraite, avec un mode de vie de loisirs locaux peu couteux (petanque, peche, brocante).",
+        "income_level": {
+            "reasoning": "Occupation 'Professions intermediaires', ancien chef d'equipe en usine devenu formateur et consultant occasionnel pour des PME: revenu moyen, superieur a un poste ouvrier standard grace a son expertise, mais sans etre celui d'un cadre superieur.",
+            "value": "med income"
+        },
+        "credit_limit": {
+            "reasoning": "Revenu moyen, personne seule sans charge de menage, activite de consultant occasionnelle en complement: un plafond intermediaire correspond a son niveau de vie stable.",
+            "value": 2000
+        },
+        "payment_habit": {
+            "reasoning": "Sa 'manie de verifier deux fois chaque boulon avant de serrer' traduit un souci du controle et de la rigueur qui se retrouve dans une gestion prudente de ses paiements, regles en totalite chaque mois.",
+            "value": "automatic_payment"
+        },
+        "subscriptions": {
+            "reasoning": "Fervent supporter du Stade Malherbe Caen suivi en Ligue 2 avec ses fils, il est abonne a une offre sportive, plus un forfait mobile standard pour un homme de 63 ans vivant seul.",
+            "value": [
+                {
+                    "date_to_charge": 4,
+                    "amount": 19.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "DAZN",
+                    "product_description": "Abonnement Ligue 2 (Stade Malherbe Caen)"
+                },
+                {
+                    "date_to_charge": 11,
+                    "amount": 15.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "SFR",
+                    "product_description": "Forfait mobile"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Vivant seul a Cormelles-le-Royal (Calvados) et proprietaire probable de son atelier et de sa Peugeot 205: electricite, assurance auto pour ses sorties de peche a Ouistreham, et assurance habitation.",
+            "value": [
+                {
+                    "date_to_charge": 7,
+                    "amount": 75.0,
+                    "charge_frequency_month": 1,
+                    "std": 15.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Facture d'electricite"
+                },
+                {
+                    "date_to_charge": 16,
+                    "amount": 340.0,
+                    "charge_frequency_month": 6,
+                    "std": 15.0,
+                    "merchant_name": "MAAF",
+                    "product_description": "Assurance auto"
+                },
+                {
+                    "date_to_charge": 25,
+                    "amount": 18.0,
+                    "charge_frequency_month": 1,
+                    "std": 2.0,
+                    "merchant_name": "Groupama",
+                    "product_description": "Assurance habitation"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "Le career_goals_and_ambitions decrit une 'transition vers la retraite' amorcee a 63 ans avec un projet de consultant independant, un tournant de vie majeur pour ses finances.",
+            "value": [
+                "transition_vers_la_retraite"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "Le persona mentionne explicitement qu'il 'sort sa vieille Peugeot 205' pour pecher et se deplacer sur la cote normande, confirmant la possession d'un vehicule.",
+            "value": "owns_1_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "primarily in-person transactions"
+        },
+        "country": "France"
+    }
+}

@@ -1,0 +1,11 @@
+# Python virtual environments
+generation/.venv_vllm/
+__pycache__/
+*.pyc
+
+# Hydra run logs
+generation/outputs/
+
+# Downloaded raw persona dataset (nvidia/Nemotron-Personas-France from Hugging Face,
+# ~8.6GB, 1M records) - re-downloadable, too large for git.
+generation/personas/nemotron_persona_fr/

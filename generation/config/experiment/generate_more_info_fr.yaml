@@ -1,0 +1,5 @@
+name: "generate_more_info"
+file_idx: 000000
+country: "France"
+credit_limit_offset: 1000
+fewshot_examples_path: "Generators/fewshot_examples_fr"

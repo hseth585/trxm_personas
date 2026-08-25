@@ -1,0 +1,106 @@
+{
+    "user_persona": {
+        "uuid": "086652178b4b4dd7a08c8e82421d46e7",
+        "professional_persona": "Max Beaucourt, a seasoned electrical technician with over thirty years in factory work, now sees himself as a pragmatic trainer and consultant, passing on his expertise in preventive maintenance and continuous improvement to young apprentices at the Mondeville vocational training center (CFA) and to artisans across Calvados.",
+        "sports_persona": "Max Beaucourt is a regular petanque player on Thursday afternoons in Cormelles-le-Royal and an avid trout fisherman on the Orne near Thue-et-Muez, while faithfully following Stade Malherbe Caen's Ligue 2 matches with his sons.",
+        "arts_persona": "Max Beaucourt spends his weekends restoring 1950s industrial lamps he finds at Caen flea markets, favoring Art Deco style, while regularly listening to Georges Brassens songs during his workshop sessions.",
+        "travel_persona": "Max Beaucourt favors short getaways in Normandy, taking out his Peugeot 205 to sea-fish at Ouistreham on weekends or enjoy oysters at Courseulles-sur-Mer, while dreaming of a future retirement bike trip across Mont Saint-Michel.",
+        "culinary_persona": "Max Beaucourt enjoys traditional Norman cuisine, with homemade teurgoule accompanying his Sunday meals, while regularly savoring fresh oysters bought at the Courseulles-sur-Mer port and a glass of farmhouse cider during his petanque games, without spending hours cooking on a daily basis.",
+        "persona": "Max Beaucourt, a tireless handyman and devoted Stade Malherbe supporter, has a habit of double-checking every bolt before tightening it and sometimes leaves his tools scattered on the workbench, reflecting his need for control mixed with a gentle disorganization.",
+        "cultural_background": "Max Beaucourt was born and raised in the Caen metropolitan area, the son of a shipyard worker and a post-office employee. From childhood, he took part in the neighborhood fairs of the Venoix district, where families gathered around stands of teurgoule and farmhouse cider. His parents instilled in him the importance of work well done, punctuality, and neighborly mutual aid, values still visible when he helps elderly neighbors carry groceries or watches the street during the Saint-Pierre festivities. Though his lineage is deeply rooted in the Norman Bocage, he also appreciates coastal influences — boat trips to Ouistreham to fish mackerel, sea festivals at Courseulles-sur-Mer where fresh oysters are enjoyed. This dual belonging, both inland and maritime, shapes his daily outlook: he seeks the stability of a solid routine while staying open to the small unexpected pleasures the region offers.",
+        "skills_and_expertise": "Max Beaucourt earned a vocational certificate (BEP) in electrical engineering after vocational high school in Caen, then spent over thirty years at an electronics components factory in the Hérouville-Saint-Clair industrial zone. Over the years he moved from assembler to team lead, a role requiring both technical skill and people management. He is skilled in reading electrical diagrams, troubleshooting surface-mount circuit boards, and preventive maintenance of assembly lines. His experience let him train new hires on safety standards (ISO 45001) and quality-control procedures, while optimizing cycle times through pragmatic workstation adjustments. He also took ongoing training in computerized inventory management (SAP) and basic project management, which now lets him work as an occasional consultant for SMEs looking to improve their production flow.",
+        "skills_and_expertise_list": "['reading electrical diagrams', 'preventive maintenance', 'safety training', 'SAP inventory management', 'project management', 'production line optimization']",
+        "hobbies_and_interests": "Max Beaucourt makes use of his sociability by regularly joining the petanque games held every Thursday afternoon at the Cormelles-le-Royal market square, where he meets former colleagues and neighbors of all ages. He's also a member of a belote club that meets at the local bar, competing with a spirit that's competitive but always friendly. On weekends, he likes taking out his old Peugeot 205 to fish for trout on the Orne near Thue-et-Muez, an activity that combines patience and precision. When staying home, he spends a few hours in his small workshop restoring 1950s industrial lamps, which he fixes up and sometimes resells at Caen flea markets. Finally, he faithfully follows Stade Malherbe Caen's matches, watching them with his sons during Ligue 2 evenings, celebrating every goal with a glass of local cider.",
+        "hobbies_and_interests_list": "['petanque', 'belote', 'trout fishing', 'restoring industrial lamps', 'following Stade Malherbe Caen', 'shared community gardens']",
+        "career_goals_and_ambitions": "At 63, Max Beaucourt is gradually planning his transition to retirement, but wants to stay active by passing on his know-how. He plans to lead practical workshops at the Mondeville vocational training center (CFA), where he could teach the basics of electrical engineering to young apprentices. He's also considering starting a small independent consulting activity to help Calvados artisans modernize their equipment without heavy investment, drawing on his experience in continuous improvement. Finally, he'd like to devote more time to volunteering, such as with the local Secours Populaire charity or the Cormelles-le-Royal shared gardens, to maintain strong social ties while enjoying his newfound freedom.",
+        "sex": "Male",
+        "age": 63,
+        "marital_status": "Divorced",
+        "household_type": "Living alone",
+        "education_level": "Vocational certificate (CAP/BEP)",
+        "occupation": "Intermediate professions",
+        "commune": "Cormelles-le-Royal",
+        "departement": "Calvados",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Max Beaucourt is a seasoned electrical technician turned trainer/consultant, divorced, living alone, holding a vocational certificate (CAP/BEP). His long factory career and occasional consulting work indicate a middle income as he approaches retirement, with a lifestyle of low-cost local hobbies (petanque, fishing, flea markets).",
+        "income_level": {
+            "reasoning": "Occupation 'intermediate professions,' a former factory team lead turned trainer and occasional consultant for SMEs: middle income, above a standard blue-collar wage thanks to his expertise, but not that of a senior manager.",
+            "value": "med income"
+        },
+        "credit_limit": {
+            "reasoning": "Middle income, living alone with no household dependents, with occasional consulting work on the side: a mid-range limit fits his stable standard of living.",
+            "value": 2000
+        },
+        "payment_habit": {
+            "reasoning": "His description as someone who 'double-checks every bolt before tightening it' reflects a concern for control and rigor, also reflected in careful management, paying his bills in full each month.",
+            "value": "automatic_payment"
+        },
+        "subscriptions": {
+            "reasoning": "A devoted Stade Malherbe Caen supporter who follows Ligue 2 with his sons, he subscribes to a sports package, plus a standard mobile plan suited to a 63-year-old man living alone.",
+            "value": [
+                {
+                    "date_to_charge": 4,
+                    "amount": 19.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "DAZN",
+                    "product_description": "Ligue 2 subscription (Stade Malherbe Caen)"
+                },
+                {
+                    "date_to_charge": 11,
+                    "amount": 15.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "SFR",
+                    "product_description": "Mobile phone plan"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Living alone in Cormelles-le-Royal (Calvados) and likely owning his workshop and his Peugeot 205: electricity, car insurance for his fishing trips to Ouistreham, and home insurance.",
+            "value": [
+                {
+                    "date_to_charge": 7,
+                    "amount": 75.0,
+                    "charge_frequency_month": 1,
+                    "std": 15.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Electricity bill"
+                },
+                {
+                    "date_to_charge": 16,
+                    "amount": 340.0,
+                    "charge_frequency_month": 6,
+                    "std": 15.0,
+                    "merchant_name": "MAAF",
+                    "product_description": "Car insurance"
+                },
+                {
+                    "date_to_charge": 25,
+                    "amount": 18.0,
+                    "charge_frequency_month": 1,
+                    "std": 2.0,
+                    "merchant_name": "Groupama",
+                    "product_description": "Home insurance"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "The career_goals_and_ambitions section describes a 'transition to retirement' beginning at age 63 with plans for independent consulting, a major turning point for his finances.",
+            "value": [
+                "transitioning_to_retirement"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "The persona explicitly mentions he 'takes out his old Peugeot 205' to fish and get around the Normandy coast, confirming he owns a vehicle.",
+            "value": "owns_1_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "primarily in-person transactions"
+        },
+        "country": "France"
+    }
+}

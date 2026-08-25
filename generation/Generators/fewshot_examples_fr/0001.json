@@ -1,0 +1,106 @@
+{
+    "user_persona": {
+        "uuid": "b7493b9ee7eb42adb97cf736821884e1",
+        "professional_persona": "Chloé Salvignol, agente d'accueil au centre social de Gennevilliers, assure la gestion quotidienne des flux de public avec une écoute attentive, maîtrisant la suite Office pour produire compte‑rendus, tableaux de suivi et mailing listes tout en restant le relais calme et diplomatique entre usagers et équipes.",
+        "sports_persona": "Chloé Salvignol privilégie la marche quotidienne pour se rendre au tram et au marché, complète parfois son activité par des séances de yoga en ligne le soir, mais reste indifférente aux compétitions sportives télévisées.",
+        "arts_persona": "Chloé Salvignol consacre ses dimanches aux expositions gratuites du MAC/VAL où elle découvre les travaux de l'artiste émergente Julie Beauchemin, emprunte régulièrement des bandes dessinées de Riad Sattouf à la médiathèque et modèle la terre lors de l'atelier de poterie de l'association Locale des Créateurs de Gennevilliers.",
+        "travel_persona": "Chloé Salvignol profite de ses congés pour explorer les villes proches comme Lyon et Annecy, tout en caressant l'idée d'un séjour culturel à Grenade pour visiter l'Alhambra et suivre les traces des poètes du Siècle d'Or.",
+        "culinary_persona": "Chloé Salvignol prépare la plupart de ses repas à partir des produits frais dénichés au marché de Gennevilliers, privilégiant les plats mijotés comme un poulet au citron et aux olives, mais n'hésite pas à recourir à des plats préparés lorsqu'elle rentre tard de son service, tout en gardant une tendresse particulière pour le couscous que sa mère lui prépare lors des réunions familiales.",
+        "persona": "Chloé Salvignol, agente d'accueil rêveuse et méticuleuse, glane idées dans les petites expositions du MAC/VAL tout en regrettant parfois ses achats impulsifs au marché et en oubliant de boire assez d'eau pendant ses longues journées debout.",
+        "cultural_background": "Chloé Salvignol a grandi dans un quartier populaire de Gennevilliers où ses parents, tous deux employés dans le secteur du nettoyage industriel, lui ont transmis le goût du travail bien fait et la valeur de l'entraide. Malgré un parcours scolaire interrompu après le CEP, elle a été élevée dans un environnement où la culture se vivait au quotidien : les après-midis passés à la bibliothèque municipale, les sorties occasionnelles au cinéma d'art et essai de Boulogne-Billancourt, et les discussions familiales autour de la musique française des années 80-90. Cette transmission lui a donné une curiosité ouverte aux idées nouvelles tout en restant attachée à la solidarité de proximité.",
+        "skills_and_expertise": "Chloé Salvignol travaille comme agente d'accueil dans un centre social local, où elle assure la gestion quotidienne des flux de public : prise de rendez-vous, orientation vers les services appropriés, tenue du standard téléphonique et traitement simple des courriers. Elle maîtrise la suite Office pour réaliser des compte-rendus, des tableaux de suivi et des mailing listes. Son sens de l'écoute et sa capacité à rester calme face aux situations imprévues lui permettent de gérer les conflits mineurs avec diplomatie. Elle participe également à l'organisation d'ateliers ponctuels (initiation au numérique, rédaction de CV) et veille au bon fonctionnement du matériel informatique du centre.",
+        "skills_and_expertise_list": "['Gestion administrative', 'Accueil téléphonique', 'Maîtrise de la suite Office', 'Prise de rendez-vous', 'Traitement du courrier', \"Animation d\\'ateliers\", 'Gestion de conflits mineurs']",
+        "hobbies_and_interests": "Chloé Salvignol profite de ses temps libres pour explorer les petites expositions gratuites du quartier des Hauts-de-Seine, notamment celles du MAC/VAL à Vitry-sur-Seine où elle aime découvrir des artistes émergents. Elle est abonnée à la médiathèque de Gennevilliers et y emprunte régulièrement des bandes dessinées contemporaines et des essais socioculturels. Le dimanche, elle fréquente le marché de Gennevilliers pour y dénicher des produits frais et discuter avec les commerçants. Elle participe aussi à un atelier de poterie mensuel organisé par une association locale, activité qui lui permet de canaliser sa sensibilité artistique tout en rencontrant d'autres habitants du secteur. Enfin, elle écoute des podcasts sur l'histoire du travail et les mouvements sociaux pendant ses trajets en tram.",
+        "hobbies_and_interests_list": "[\"Visite d\\'expositions d\\'art contemporain\", \"Lecture de bandes dessinées et d\\'essais\", 'Marché de Gennevilliers', 'Atelier de poterie', 'Écoute de podcasts historiques', 'Balades le long de la Seine', 'Bénévolat dans une association de quartier']",
+        "career_goals_and_ambitions": "Chloé Salvignol souhaite stabiliser sa situation financière en décrochant un CDI dans le même centre social, tout en suivant une formation courte en médiation culturelle afin d'élargir ses missions vers l'accompagnement de projets artistiques de quartier. À moyen terme, elle envisage de devenir référente famille, rôle qui lui permettrait de conjuguer son goût pour l'organisation et son intérêt pour l'accompagnement des parents isolés. Elle reste réaliste : elle sait que ces évolutions passent par la validation de compétences via le compte personnel de formation et par la prise de responsabilités progressives.",
+        "sex": "Femme",
+        "age": 32,
+        "marital_status": "Célibataire",
+        "household_type": "Famille monoparentale",
+        "education_level": "Sans diplôme ou CEP",
+        "occupation": "Employés",
+        "commune": "Gennevilliers",
+        "departement": "Hauts-de-Seine",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Chloe Salvignol est agente d'accueil, celibataire, cheffe d'une famille monoparentale, sans diplome au-dela du CEP. Le texte insiste sur ses 'achats impulsifs au marche' et un poste d'accueil peu remunerateur en Ile-de-France, ce qui dessine un profil a revenu modeste avec une gestion serree du budget.",
+        "income_level": {
+            "reasoning": "Agente d'accueil dans un centre social, occupation classee 'Employes', sans diplome superieur au CEP, cheffe de famille monoparentale: le revenu se situe en bas de l'echelle des revenus, proche du SMIC.",
+            "value": "low income"
+        },
+        "credit_limit": {
+            "reasoning": "Revenu modeste, statut de famille monoparentale et tendance aux 'achats impulsifs' evoquee dans le persona justifient un plafond de carte prudent pour limiter le risque de surendettement.",
+            "value": 800
+        },
+        "payment_habit": {
+            "reasoning": "Le persona note qu'elle 'regrette parfois ses achats impulsifs au marche', signe d'une gestion moins rigoureuse; avec un revenu serre elle est plus susceptible de ne regler que le minimum certains mois pour etaler ses depenses.",
+            "value": "minimum_payment"
+        },
+        "subscriptions": {
+            "reasoning": "Elle emprunte des bandes dessinees a la mediatheque plutot que d'acheter, mais un forfait mobile low-cost et un service de streaming abordable pour ses soirees yoga en ligne sont coherents avec son mode de vie citadin et econome.",
+            "value": [
+                {
+                    "date_to_charge": 7,
+                    "amount": 9.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Free Mobile",
+                    "product_description": "Forfait mobile low-cost"
+                },
+                {
+                    "date_to_charge": 12,
+                    "amount": 7.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Netflix",
+                    "product_description": "Abonnement streaming (offre standard avec pub)"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Locataire probable a Gennevilliers (Hauts-de-Seine) en famille monoparentale: loyer, electricite et assurance habitation locataire representent l'essentiel des charges fixes.",
+            "value": [
+                {
+                    "date_to_charge": 3,
+                    "amount": 780.0,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Bailleur social - Hauts-de-Seine Habitat",
+                    "product_description": "Loyer"
+                },
+                {
+                    "date_to_charge": 10,
+                    "amount": 55.0,
+                    "charge_frequency_month": 1,
+                    "std": 15.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Facture d'electricite"
+                },
+                {
+                    "date_to_charge": 18,
+                    "amount": 12.5,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "MACIF",
+                    "product_description": "Assurance habitation locataire"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "Le household_type 'Famille monoparentale' indique qu'elle eleve seule au moins un enfant, un facteur determinant pour ses depenses courantes.",
+            "value": [
+                "cheffe_de_famille_monoparentale"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "Elle se deplace 'a pied' pour rejoindre le tram et le marche selon le sports_persona, signe qu'elle vit sans voiture personnelle en petite couronne parisienne bien desservie par les transports.",
+            "value": "no_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "frequent small purchases (e.g., daily coffee, snacks)"
+        },
+        "country": "France"
+    }
+}

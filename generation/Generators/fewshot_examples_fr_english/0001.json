@@ -1,0 +1,106 @@
+{
+    "user_persona": {
+        "uuid": "b7493b9ee7eb42adb97cf736821884e1",
+        "professional_persona": "Chloé Salvignol, a front-desk agent at the Gennevilliers community center, manages the daily flow of visitors with attentive listening, is skilled with the Office suite to produce reports, tracking sheets, and mailing lists, and remains the calm, diplomatic go-between for users and staff.",
+        "sports_persona": "Chloé Salvignol favors daily walking to get to the tram and the market, sometimes supplementing this with evening online yoga sessions, but remains indifferent to televised sporting competitions.",
+        "arts_persona": "Chloé Salvignol devotes her Sundays to the free exhibitions at MAC/VAL, where she discovers the work of emerging artist Julie Beauchemin, regularly borrows graphic novels by Riad Sattouf from the media library, and shapes clay at the pottery workshop of the local Gennevilliers creators' association.",
+        "travel_persona": "Chloé Salvignol uses her time off to explore nearby cities like Lyon and Annecy, while entertaining the idea of a cultural stay in Granada to visit the Alhambra and follow in the footsteps of Golden Age poets.",
+        "culinary_persona": "Chloé Salvignol prepares most of her meals from fresh produce found at the Gennevilliers market, favoring slow-cooked dishes like lemon-and-olive chicken, but doesn't hesitate to use ready meals when she gets home late from her shift, while keeping a special fondness for the couscous her mother makes at family gatherings.",
+        "persona": "Chloé Salvignol, a dreamy and meticulous front-desk agent, picks up ideas from the small exhibitions at MAC/VAL while sometimes regretting her impulsive purchases at the market and forgetting to drink enough water during her long days on her feet.",
+        "cultural_background": "Chloé Salvignol grew up in a working-class neighborhood of Gennevilliers, where her parents, both employed in industrial cleaning, instilled in her the value of a job well done and mutual aid. Despite school ending after her lower-secondary certificate (CEP), she was raised in an environment where culture was part of everyday life: afternoons spent at the municipal library, occasional outings to the art-house cinema in Boulogne-Billancourt, and family discussions about French music from the 80s and 90s. This upbringing gave her an open curiosity toward new ideas while remaining attached to local solidarity.",
+        "skills_and_expertise": "Chloé Salvignol works as a front-desk agent at a local community center, where she manages the daily flow of visitors: scheduling appointments, directing people to the right services, staffing the switchboard, and handling basic correspondence. She is skilled with the Office suite for producing reports, tracking sheets, and mailing lists. Her listening skills and ability to stay calm under unexpected situations let her handle minor conflicts diplomatically. She also helps organize occasional workshops (digital literacy, resume writing) and keeps the center's computer equipment running smoothly.",
+        "skills_and_expertise_list": "['Administrative management', 'Phone reception', 'Office suite proficiency', 'Appointment scheduling', 'Mail handling', 'Workshop facilitation', 'Minor conflict management']",
+        "hobbies_and_interests": "Chloé Salvignol uses her free time to explore the small free exhibitions in the Hauts-de-Seine area, particularly at MAC/VAL in Vitry-sur-Seine, where she likes discovering emerging artists. She's a member of the Gennevilliers media library and regularly borrows contemporary graphic novels and socio-cultural essays. On Sundays she frequents the Gennevilliers market to find fresh produce and chat with vendors. She also takes part in a monthly pottery workshop run by a local association, an activity that lets her channel her artistic sensibility while meeting other residents. Finally, she listens to podcasts about labor history and social movements during her tram commutes.",
+        "hobbies_and_interests_list": "['Visiting contemporary art exhibitions', 'Reading graphic novels and essays', 'Gennevilliers market', 'Pottery workshop', 'Listening to history podcasts', 'Walks along the Seine', 'Volunteering at a neighborhood association']",
+        "career_goals_and_ambitions": "Chloé Salvignol wants to stabilize her financial situation by landing a permanent contract (CDI) at the same community center, while pursuing a short training in cultural mediation to broaden her role toward supporting neighborhood art projects. In the medium term, she hopes to become a family case referent, a role that would let her combine her taste for organization with her interest in supporting isolated parents. She stays realistic: she knows these steps require validating skills through her personal training account and gradually taking on more responsibility.",
+        "sex": "Female",
+        "age": 32,
+        "marital_status": "Single",
+        "household_type": "Single-parent family",
+        "education_level": "No diploma / lower-secondary certificate (CEP)",
+        "occupation": "Clerical/service employees",
+        "commune": "Gennevilliers",
+        "departement": "Hauts-de-Seine",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Chloe Salvignol is a front-desk agent, single, head of a single-parent family, with no diploma beyond the CEP. The text highlights her 'impulsive purchases at the market' and an entry-level reception job in the Paris region, painting a picture of modest income with tight budget management.",
+        "income_level": {
+            "reasoning": "Front-desk agent at a community center, occupation classified as 'clerical employee,' no diploma beyond the CEP, head of a single-parent household: income sits at the lower end of the scale, close to minimum wage.",
+            "value": "low income"
+        },
+        "credit_limit": {
+            "reasoning": "Modest income, single-parent status, and the tendency toward 'impulsive purchases' noted in the persona justify a cautious card limit to limit the risk of over-indebtedness.",
+            "value": 800
+        },
+        "payment_habit": {
+            "reasoning": "The persona notes she 'sometimes regrets her impulsive purchases at the market,' a sign of less rigorous management; with a tight income she is more likely to pay only the minimum some months to spread out her expenses.",
+            "value": "minimum_payment"
+        },
+        "subscriptions": {
+            "reasoning": "She borrows graphic novels from the media library rather than buying them, but a low-cost mobile plan and an affordable streaming service for her evening online yoga sessions fit her frugal, urban lifestyle.",
+            "value": [
+                {
+                    "date_to_charge": 7,
+                    "amount": 9.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Free Mobile",
+                    "product_description": "Low-cost mobile plan"
+                },
+                {
+                    "date_to_charge": 12,
+                    "amount": 7.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Netflix",
+                    "product_description": "Streaming subscription (standard with ads)"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Likely a renter in Gennevilliers (Hauts-de-Seine) as a single-parent household: rent, electricity, and renter's home insurance make up the bulk of her fixed costs.",
+            "value": [
+                {
+                    "date_to_charge": 3,
+                    "amount": 780.0,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Social landlord - Hauts-de-Seine Habitat",
+                    "product_description": "Rent"
+                },
+                {
+                    "date_to_charge": 10,
+                    "amount": 55.0,
+                    "charge_frequency_month": 1,
+                    "std": 15.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Electricity bill"
+                },
+                {
+                    "date_to_charge": 18,
+                    "amount": 12.5,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "MACIF",
+                    "product_description": "Renter's home insurance"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "The household_type 'single-parent family' indicates she raises at least one child alone, a determining factor for her everyday expenses.",
+            "value": [
+                "single_parent_household_head"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "Per the sports_persona, she gets around 'on foot' to reach the tram and the market, a sign that she lives without a personal car in the well-connected inner Paris suburbs.",
+            "value": "no_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "frequent small purchases (e.g., daily coffee, snacks)"
+        },
+        "country": "France"
+    }
+}

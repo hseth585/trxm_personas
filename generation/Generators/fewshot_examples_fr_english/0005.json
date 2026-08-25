@@ -1,0 +1,98 @@
+{
+    "user_persona": {
+        "uuid": "3ce59bba0259420d97d22595e2f414ba",
+        "professional_persona": "Alicia Goeman, 23, is preparing a work-study program toward a childcare vocational certificate (CAP petite enfance), putting to use her office-tool skills, organizational sense, and attentive listening to support early-childhood care facilities or take on administrative tasks in local retail.",
+        "sports_persona": "Alicia Goeman spends her weekends hiking the Haut-Jura trails around Saint-Genis-Pouilly, where she enjoys views of Mont Blanc on moderate hikes, an activity she does solo or with a few friends without aiming for any particular performance.",
+        "arts_persona": "Alicia Goeman feeds her imagination by devouring graphic novels by Riad Sattouf and Pénélope Bagieu at the Saint-Genis-Pouilly media library, immersing herself in the poetic storytelling of indie video games like 'Journey' and 'Gris,' and expressing her creativity by knitting scarves that she gives to loved ones.",
+        "travel_persona": "Alicia Goeman is considering a winter getaway to the Bruges Christmas markets to enjoy the speculoos and hot milk atmosphere, while favoring train excursions to Annecy or Lake Geneva to get away without straying too far from her home in Ain.",
+        "culinary_persona": "Alicia Goeman regularly cooks dishes borrowed from Northern tradition — carbonnade slow-cooked in beer, Liège waffles topped with homemade whipped cream, and fragrant speculoos — while putting together seasonal meals with vegetables from the Saint-Genis-Pouilly market, and falling back on pasta and eggs when short on time.",
+        "persona": "Alicia Goeman, 23, combines contemplative hikes in the Jura with meticulous preparation of Northern recipes, while remaining somewhat reluctant to share her personal successes, preferring small discreet gestures to grand statements.",
+        "cultural_background": "Alicia Goeman was born in Saint-Genis-Pouilly, in Ain, into a family whose roots trace back to Belgian Flanders. Her grandparents settled in France in the seventies, bringing with them customs that still persist today. Each winter, Alicia Goeman's home still echoes with Saint Nicholas songs, and homemade speculoos, served with a glass of warm milk, often appear on the table. French remains the language of everyday life, but a few Flemish expressions occasionally slip into family conversations, a reminder of a subtle heritage. The values passed down emphasize respect for modest work, neighborly solidarity, and discretion about personal success. Alicia Goeman lives out these influences through a preference for small, intimate gatherings over big parties, and she appreciates simple rituals marking the change of seasons, like preparing thick soups when the first cold weather arrives. This mix of openness to new ideas and attachment to time-tested practices shapes her outlook on the world.",
+        "skills_and_expertise": "Alicia Goeman earned her middle-school certificate (brevet des collèges) and, despite currently having no professional activity, has developed practical know-how useful for various entry-level jobs. She's skilled in the basics of word processing and spreadsheets, which lets her format letters, track a monthly budget, or create simple tables to manage her expenses. Through occasional odd jobs like building caretaking or administrative support for local nonprofits, Alicia Goeman knows how to welcome visitors, take phone messages, and file documents using an alphanumeric filing system. She also has good listening and observation skills, letting her quickly spot the needs of an elderly person or a child when volunteering at a neighborhood community center. Finally, Alicia Goeman knows how to prepare balanced meals on a tight budget, combining seasonal produce from the Saint-Genis-Pouilly market with staples like pasta, canned vegetables, and eggs.",
+        "skills_and_expertise_list": "['basic word processing', 'spreadsheet use (Excel/LibreOffice)', 'mail handling and filing', 'phone reception and message-taking', 'budget meal preparation', 'simple monthly budgeting']",
+        "hobbies_and_interests": "Alicia Goeman spends much of her free time exploring the Jura trails surrounding Saint-Genis-Pouilly, particularly enjoying the Mont Blanc views when she reaches the Haut-Jura range. She also likes reading graphic novels and comics by francophone authors, which she finds at the town's media library or in the book-exchange boxes near the train station. When staying home, Alicia Goeman regularly gets into cooking dishes inspired by Flemish cuisine, like slow-simmered carbonnade flamande or Liège waffles served with homemade whipped cream. Knitting is another of her favorite pastimes: she makes scarves and hats that she gives to friends for their birthdays. Finally, Alicia Goeman spends a few hours each week playing indie video games on her laptop, favoring titles that combine thoughtful narrative with soothing gameplay, such as 'Journey' or 'Gris.'",
+        "hobbies_and_interests_list": "['hiking in the Jura', 'reading graphic novels', 'cooking Flemish-inspired dishes', 'knitting', 'indie video games']",
+        "career_goals_and_ambitions": "Alicia Goeman plans to pursue a work-study program to earn a childcare vocational certificate (CAP petite enfance), a field that matches her love of human contact and her desire to support young children. She believes this diploma will open doors to daycare centers, drop-in childcare, or activity-leader positions at leisure centers, letting her work part-time while possibly pursuing a vocational baccalaureate afterward. Meanwhile, Alicia Goeman remains open to working in local retail, for example as a salesperson in a bakery or grocery store, where she could put her organizational sense and cash-handling skills to use. Whichever path she chooses, her main goal is to find stable work that lets her gradually increase her income beyond her current level of 380 euros a month, while keeping a balance between work life and time devoted to her hobbies and family.",
+        "sex": "Female",
+        "age": 23,
+        "marital_status": "Single",
+        "household_type": "Living alone",
+        "education_level": "Lower-secondary certificate (Brevet)",
+        "occupation": "Not in the labor force",
+        "commune": "Saint-Genis-Pouilly",
+        "departement": "Ain",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Alicia Goeman is 23, single, lives alone, currently without professional activity as she prepares a work-study childcare certificate (CAP petite enfance). The text explicitly states a monthly income of around 380 euros, clearly placing her in the lowest income bracket.",
+        "income_level": {
+            "reasoning": "The career_goals_and_ambitions section explicitly mentions a 'current threshold of 380 euros a month,' a very low income matching a young person with no stable job while awaiting a work-study placement.",
+            "value": "no income"
+        },
+        "credit_limit": {
+            "reasoning": "With income close to zero and no stable professional activity, a very reduced card limit is the only responsible level to avoid over-indebtedness for a 23-year-old.",
+            "value": 300
+        },
+        "payment_habit": {
+            "reasoning": "The skills_and_expertise section notes that she 'knows how to prepare balanced meals on a tight budget' and follows 'a simple monthly budget': this budget discipline translates into carefully paying off each purchase manually to avoid any interest.",
+            "value": "manual_payment"
+        },
+        "subscriptions": {
+            "reasoning": "Her hobbies (indie video games, graphic novels) and tight budget point to a very affordable mobile plan, with no paid streaming subscription given her limited resources.",
+            "value": [
+                {
+                    "date_to_charge": 5,
+                    "amount": 5.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Free Mobile",
+                    "product_description": "Reduced mobile plan"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "Living alone in Saint-Genis-Pouilly (Ain) with very low income, she likely rents a small room or studio: modest rent, reduced electricity, and mandatory youth/student home insurance.",
+            "value": [
+                {
+                    "date_to_charge": 3,
+                    "amount": 420.0,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Private landlord - Ain",
+                    "product_description": "Studio rent"
+                },
+                {
+                    "date_to_charge": 10,
+                    "amount": 30.0,
+                    "charge_frequency_month": 1,
+                    "std": 8.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Electricity bill"
+                },
+                {
+                    "date_to_charge": 18,
+                    "amount": 8.5,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "MAE",
+                    "product_description": "Youth home insurance"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "The professional_persona notes she 'is preparing a work-study program toward a childcare vocational certificate,' a major professional transition that will soon change her income.",
+            "value": [
+                "about_to_start_a_work_study_program"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "Her Haut-Jura hikes are described as done 'solo or with a few friends' with no mention of a vehicle, and her very low income of 380 euros/month makes maintaining a car unlikely for a 23-year-old in a rural area served by train to Geneva.",
+            "value": "no_car"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "budget-conscious and infrequent major purchases"
+        },
+        "country": "France"
+    }
+}

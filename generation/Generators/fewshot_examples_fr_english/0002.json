@@ -1,0 +1,122 @@
+{
+    "user_persona": {
+        "uuid": "218de751702542febd4238496a88c510",
+        "professional_persona": "Sylvie Neau is a cultural project officer for the Ternois community services department, expert in putting together grant applications (FEADER, Creative Europe, DRAC) and heritage mediation, who combines administrative rigor with listening to residents while coordinating mixed teams of staff and volunteers.",
+        "sports_persona": "Sylvie Neau stays fit by joining a weekly guided hike through the Audomarois marsh with her Sunday walkers' club, supplemented by at-home stretching sessions to preserve her mobility.",
+        "arts_persona": "Sylvie Neau feeds her artistic curiosity by attending concerts of the Pas-de-Calais Chamber Orchestra in Béthune, jazz-café jam nights in Lille, and by shaping bowls inspired by Flemish ceramics at a community pottery workshop in Arras.",
+        "travel_persona": "Sylvie Neau enjoys short cultural getaways, having recently explored the museums of Lille and the historic breweries of Brussels, while considering a discovery trip to the medieval towns of French Flanders to meet local artisans.",
+        "culinary_persona": "Sylvie Neau enjoys preparing regional specialties such as potjevleesch, carbonade flamande, and sugar tart, which she serves at her friendly bridge games, while staying open to trying new recipes picked up at her pottery workshops.",
+        "persona": "Sylvie Neau embodies the keeper of local memory who, while cultivating an open curiosity for the arts and new ideas, retains a certain wariness of novelty and sometimes tries to control every detail of her projects, at the risk of wearing herself out.",
+        "cultural_background": "Sylvie Neau was born and raised in Magnicourt-en-Comte, a small rural town in Pas-de-Calais, where her family roots run deep in the textile and agricultural working world. Her parents, workers in a local spinning mill and later owners of a small village café, instilled in her a taste for work well done, the value of neighborly solidarity, and a certain wariness of vague promises. A child of the sixties, she witnessed the gradual closure of the factories and the transformation of the region, which fed her attachment to industrial heritage and the oral traditions of the mining basin. Though her family stayed loyal to the region, Sylvie was always curious about ideas from elsewhere, nourished by the cultural radio programs she listened to in the evenings and school trips to Lille or Brussels. This dual belonging — local roots and openness to the world — shaped an identity where respect for the past is combined with a desire to share her region's lesser-known riches with a wider audience.",
+        "skills_and_expertise": "After a vocational degree (BTS) in cultural organization management followed by a professional bachelor's in heritage mediation, Sylvie Neau began her career as a facilitator for the Ternois community of communes' cultural department. She quickly moved into project-officer roles, designing and running temporary exhibitions on the mining basin's industrial history, heritage interpretation trails, and oral-history workshops for schoolchildren. Over the years she built solid expertise in writing grant applications (FEADER, Creative Europe, DRAC), managing multi-year budgets, coordinating mixed teams of staff and volunteers, and using digital mediation tools (virtual tours, online catalogs). Her ability to combine administrative rigor with artistic sensitivity lets her negotiate with institutional partners while staying attentive to residents, making her a key contact for culture-based regional development projects.",
+        "skills_and_expertise_list": "['Cultural project management', 'Grant application writing', 'Mediation and workshop facilitation', 'Knowledge of regional industrial heritage', 'Budget and financial tracking', 'Coordination of mixed teams', 'Institutional and digital communication', 'Cultural impact assessment']",
+        "hobbies_and_interests": "Sylvie Neau leads a life rich in sensory and intellectual discovery. On weekends, she regularly attends her book club meetings, discussing contemporary French and translated novels, showing a particular taste for stories exploring memory and regional identity. A fan of classical music and jazz, she attends concerts by the Pas-de-Calais Chamber Orchestra at the Béthune Auditorium, as well as jam nights at Lille's jazz café. An enthusiastic walker, she covers the trails of the Audomarois marsh with her Sunday hiking group, combining exercise with observing local wildlife. Curious about new practices, she recently joined a community pottery workshop in Arras, shaping bowls inspired by Flemish ceramics. Finally, she enjoys cooking regional specialties — potjevleesch, carbonade flamande, and sugar tart — which she shares at friendly meals with her bridge-club friends, where her competitive streak finds a friendly outlet.",
+        "hobbies_and_interests_list": "['Book club reading', 'Classical and jazz concerts', 'Hiking', 'Pottery workshop', 'Regional cooking', 'Bridge games']",
+        "career_goals_and_ambitions": "As retirement approaches, Sylvie Neau wants to consolidate the legacy she has helped build by launching a working-heritage interpretation trail linking Magnicourt-en-Comte to neighboring towns, with explanatory panels and a free mobile app. She also plans to mentor the next generation of mediators by running a coaching program within the cultural department, to pass on her methods for project design and funding applications. She also dreams of devoting more time to writing a collection of interviews with former workers from local factories, to be published by a regional press. These goals are realistic given her network, experience, and regional grants available for industrial memory projects.",
+        "sex": "Female",
+        "age": 63,
+        "marital_status": "Married",
+        "household_type": "Couple without children",
+        "education_level": "Bachelor's degree (3-4 years)",
+        "occupation": "Managers and higher intellectual professions",
+        "commune": "Magnicourt-en-Comte",
+        "departement": "Pas-de-Calais",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "reasoning": "Sylvie Neau is a manager in the cultural sector (writing grant applications, managing multi-year budgets), married, with no dependent children, holding a bachelor's degree, and nearing retirement. This experienced senior-manager profile corresponds to a high income and well-managed finances.",
+        "income_level": {
+            "reasoning": "Occupation 'managers and higher intellectual professions,' a responsible position (cultural project officer managing multi-year budgets), married household with no dependent children: high income typical of a manager late in her career.",
+            "value": "high income"
+        },
+        "credit_limit": {
+            "reasoning": "An experienced senior manager with a well-managed budget and no children to support; a comfortable limit fits her standard of living and financial stability.",
+            "value": 5500
+        },
+        "payment_habit": {
+            "reasoning": "Her professional 'administrative rigor' (writing grant applications, budget tracking) suggests equally disciplined personal management, with full automatic payment of her balance.",
+            "value": "automatic_payment"
+        },
+        "subscriptions": {
+            "reasoning": "A fan of classical music and jazz (Pas-de-Calais Chamber Orchestra concerts), reading (book club), and heritage, she subscribes to streaming and cultural press services.",
+            "value": [
+                {
+                    "date_to_charge": 5,
+                    "amount": 9.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Qobuz",
+                    "product_description": "Hi-fi music streaming"
+                },
+                {
+                    "date_to_charge": 14,
+                    "amount": 12.9,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Le Monde",
+                    "product_description": "Digital newspaper subscription"
+                },
+                {
+                    "date_to_charge": 20,
+                    "amount": 8.99,
+                    "charge_frequency_month": 1,
+                    "std": 0.0,
+                    "merchant_name": "Orange",
+                    "product_description": "Mobile phone plan"
+                }
+            ]
+        },
+        "recurring_variable_bills": {
+            "reasoning": "A married couple with no children, likely homeowners in Magnicourt-en-Comte (a rural town in Pas-de-Calais): electricity, home insurance, car insurance for her hikes and cultural outings, and property tax.",
+            "value": [
+                {
+                    "date_to_charge": 6,
+                    "amount": 130.0,
+                    "charge_frequency_month": 1,
+                    "std": 25.0,
+                    "merchant_name": "EDF",
+                    "product_description": "Electricity bill"
+                },
+                {
+                    "date_to_charge": 12,
+                    "amount": 480.0,
+                    "charge_frequency_month": 6,
+                    "std": 20.0,
+                    "merchant_name": "AXA",
+                    "product_description": "Car insurance"
+                },
+                {
+                    "date_to_charge": 22,
+                    "amount": 28.0,
+                    "charge_frequency_month": 1,
+                    "std": 4.0,
+                    "merchant_name": "MAIF",
+                    "product_description": "Home insurance"
+                },
+                {
+                    "date_to_charge": 1,
+                    "amount": 950.0,
+                    "charge_frequency_month": 12,
+                    "std": 0.0,
+                    "merchant_name": "Tresor Public",
+                    "product_description": "Property tax"
+                }
+            ]
+        },
+        "life_events": {
+            "reasoning": "At 63, the career_goals_and_ambitions section explicitly mentions 'approaching retirement,' a major life event that will change her income and budget planning.",
+            "value": [
+                "approaching_retirement"
+            ]
+        },
+        "car_ownership": {
+            "reasoning": "Weekly hikes to the Audomarois marsh and trips to Lille and Brussels for a married couple in rural Pas-de-Calais imply owning at least one car, likely two for an active couple.",
+            "value": "owns_2_cars"
+        },
+        "spending_patterns": {
+            "reasoning": "programmatically overwritten",
+            "value": "balanced spending with occasional large purchases (e.g., travel, electronics)"
+        },
+        "country": "France"
+    }
+}
