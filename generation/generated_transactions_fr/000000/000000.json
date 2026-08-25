@@ -1,0 +1,832 @@
+{
+    "user_persona": {
+        "persona": "Epse Janiak allie rigueur ouvri\u00e8re et curiosit\u00e9 artistique, avec la manie de v\u00e9rifier syst\u00e9matiquement les \u00e9tiquettes de s\u00e9curit\u00e9 avant chaque intervention et la tendance \u00e0 remettre \u00e0 plus tard le rangement de son atelier de poterie lorsqu'elle est absorb\u00e9e par une exposition.",
+        "professional_persona": "Epse Janiak est une technicienne de maintenance industrielle qui ma\u00eetrise la lecture de plans m\u00e9caniques, le diagnostic de pannes et les interventions de premier niveau sur des \u00e9quipements \u00e9lectroportatifs, tout en appr\u00e9ciant le travail d'\u00e9quipe et en visant progressivement un r\u00f4le de chef d\u2019\u00e9quipe tout en restant proche du terrain.",
+        "sports_persona": "Epse Janiak entretient une activit\u00e9 physique mod\u00e9r\u00e9e en pratiquant le yoga doux deux fois par semaine et en parcourant les sentiers des terrils du bassin minier lors de ses promenades hebdomadaires, tout en suivant occasionnellement les matchs du LOSC \u00e0 la t\u00e9l\u00e9vision.",
+        "arts_persona": "Epse Janiak nourrit sa sensibilit\u00e9 artistique en assistant r\u00e9guli\u00e8rement aux expositions temporaires du Louvre-Lens, notamment celles consacr\u00e9es \u00e0 des artistes contemporains comme Pierre Huyghe ou Sophie Calle, tout en fa\u00e7onnant ses propres cr\u00e9ations lors des ateliers de poterie du centre social o\u00f9 elle explore les textures de la terre cuite.",
+        "travel_persona": "Epse Janiak privil\u00e9gie les escapades proches de chez elle, comme les weekends dans les Flandres belges pour d\u00e9couvrir les brasseries locales et les march\u00e9s de Lille, tout en r\u00eavant d'un voyage culturel au Japon pour visiter les jardins de Kyoto et les mus\u00e9es d'art contemporain de Tokyo.",
+        "culinary_persona": "Epse Janiak pr\u00e9pare majoritairement des plats simples et r\u00e9confortants \u00e0 base de pommes de terre, de l\u00e9gumes de saison et de viande blanche, tout en appr\u00e9ciant les sp\u00e9cialit\u00e9s du Nord comme la carbonade flamande lors des r\u00e9unions familiales et en prenant plaisir \u00e0 exp\u00e9rimenter des recettes de p\u00e2tisserie l\u00e9g\u00e8re lors de ses ateliers de poterie o\u00f9 elle apporte parfois ses propres g\u00e2teaux.",
+        "skills_and_expertise_list": "['Lecture de plans m\u00e9caniques', 'Maintenance de premier niveau', \"Utilisation d\\'outils \u00e9lectroportatifs\", 'Respect des consignes de s\u00e9curit\u00e9', 'Travail en \u00e9quipe']",
+        "hobbies_and_interests_list": "[\"Visite d\\'expositions au Louvre-Lens\", 'Lecture de romans graphiques', 'Atelier de poterie communautaire', 'Randonn\u00e9e sur les terrils du bassin minier', 'Pratique du yoga doux', \"B\u00e9n\u00e9volat \u00e0 l\\'Accueil Familles de Bruay-la-Buissi\u00e8re\"]",
+        "career_goals_and_ambitions": "Epse aimerait \u00e9voluer vers un poste de chef d\u2019\u00e9quipe maintenance, o\u00f9 elle pourrait encadrer deux \u00e0 trois techniciens tout en continuant \u00e0 intervenir sur le terrain. Pour atteindre cet objectif, elle envisage de suivre une validation des acquis de l\u2019exp\u00e9rience (VAE) afin d\u2019obtenir un Bac Pro Maintenance des \u00e9quipements, formation qu\u2019elle pourrait suivre en soir\u00e9es au CFA de B\u00e9thune. Par ailleurs, elle souhaite obtenir le CACES R489 cat\u00e9gorie 3 pour manipuler des chariots \u00e9l\u00e9vateurs tout-terrain, ce qui \u00e9largirait ses possibilit\u00e9s d\u2019affectation sur les chantiers de voirie du d\u00e9partement. Enfin, elle nourrit l\u2019ambition de devenir r\u00e9f\u00e9rente s\u00e9curit\u00e9 volontaire aupr\u00e8s du repr\u00e9sentant du personnel, afin de mettre en pratique son sens du bien-\u00eatre collectif.",
+        "sex": "Femme",
+        "age": 39,
+        "marital_status": "Pacs\u00e9(e)",
+        "education_level": "CAP ou BEP",
+        "occupation": "Ouvriers",
+        "bachelors_field": null,
+        "uuid": "beb99f674164431ebd966e756857601f",
+        "cultural_background": "Epse Janiak est n\u00e9e \u00e0 Bruay-la-Buissi\u00e8re, fille d\u2019un p\u00e8re qui a travaill\u00e9 trente ans comme machiniste dans les anciennes mines du bassin et d\u2019une m\u00e8re employ\u00e9e \u00e0 la cantine scolaire du quartier. Elle a grandi dans un environnement o\u00f9 la solidarit\u00e9 de voisinage \u00e9tait naturelle, les f\u00eates de la ducasse et les march\u00e9s du vendredi rythmaient l\u2019ann\u00e9e. Les valeurs transmises mettent l\u2019accent sur le travail honn\u00eate, la prudence financi\u00e8re et le respect des a\u00een\u00e9s, tout en laissant une place \u00e0 la curiosit\u00e9 culturelle : ses parents l\u2019emmenaient r\u00e9guli\u00e8rement voir les expositions itin\u00e9rantes du Louvre-Lens et \u00e9coutaient ensemble des chants de cornemuse lors des comm\u00e9morations du 11 novembre. Cette double ancrage \u2013 h\u00e9ritage ouvrier du Nord-Pas-de-Calais et ouverture vers les arts \u2013 fa\u00e7onne son rapport au monde, o\u00f9 elle cherche \u00e0 allier rigueur quotidienne et enrichissement personnel.",
+        "skills_and_expertise": "Titulaire d\u2019un CAP en maintenance industrielle obtenu apr\u00e8s une alternance dans une sous-traitance automobile de la r\u00e9gion, Epse ma\u00eetrise la lecture de plans m\u00e9caniques, le diagnostic de pannes simples sur des lignes de montage et l\u2019intervention de premi\u00e8re niveau sur des \u00e9quipements \u00e9lectroportatifs. Elle conna\u00eet les proc\u00e9dures de verrouillage/\u00e9tiquetage, sait manipuler les chariots \u00e9l\u00e9vateurs apr\u00e8s avoir pass\u00e9 son CACES R489 cat\u00e9gorie 1, et veille syst\u00e9matiquement au port des \u00e9quipements de protection individuelle. Son exp\u00e9rience sur le terrain lui a appris \u00e0 organiser son poste de travail pour limiter les temps d\u2019arr\u00eat, \u00e0 communiquer clairement avec les chefs d\u2019\u00e9quipe et \u00e0 rep\u00e9rer les signes pr\u00e9curseurs d\u2019usure. Elle participe \u00e9galement aux formations internes sur les bonnes pratiques ergonomiques, ce qui lui permet d\u2019ajuster ses gestes et de pr\u00e9venir les troubles musculo-squelettiques.",
+        "hobbies_and_interests": "Pendant son temps libre, Epse aime fl\u00e2ner dans les expositions temporaires du Louvre-Lens, particuli\u00e8rement celles consacr\u00e9es \u00e0 l\u2019art contemporain r\u00e9gional, o\u00f9 elle prend le temps de lire les cartels et de discuter avec les m\u00e9diateurs. Elle participe chaque mois \u00e0 un atelier de poterie organis\u00e9 par le centre social de la ville, activit\u00e9 qui lui permet de travailler ses mains autrement que sur les machines et d\u2019exprimer sa sensibilit\u00e9 artistique. Lorsqu\u2019elle recherche la solitude, elle emprunte les sentiers des terrils du bassin minier, o\u00f9 elle observe la flore qui reprend ses droits tout en \u00e9coutant des playlists de folk indie sur son casque. Elle consacre \u00e9galement quelques heures par semaine \u00e0 du b\u00e9n\u00e9volat \u00e0 l\u2019Accueil Familles de Bruay-la-Buissi\u00e8re, o\u00f9 elle aide \u00e0 l\u2019organisation de go\u00fbters pour les enfants du quartier. Enfin, elle pratique le yoga doux deux fois par semaine dans une salle communale, cherchant \u00e0 \u00e9quilibrer son besoin d\u2019organisation avec des moments de l\u00e2cher-prise.",
+        "household_type": "Couple avec enfant(s)",
+        "commune": "Bruay-la-Buissi\u00e8re",
+        "departement": "Pas-de-Calais",
+        "country": "France"
+    },
+    "user_financial_profile": {
+        "income_level": "med income",
+        "credit_limit": 3500,
+        "payment_habit": "automatic_payment",
+        "subscriptions": [
+            {
+                "date_to_charge": 5,
+                "amount": 9.99,
+                "charge_frequency_month": 1,
+                "std": 0,
+                "merchant_name": "Netflix",
+                "product_description": "Abonnement streaming"
+            },
+            {
+                "date_to_charge": 12,
+                "amount": 19.99,
+                "charge_frequency_month": 1,
+                "std": 0,
+                "merchant_name": "Orange",
+                "product_description": "Forfait mobile"
+            }
+        ],
+        "recurring_variable_bills": [
+            {
+                "date_to_charge": 3,
+                "amount": 950.0,
+                "charge_frequency_month": 1,
+                "std": 0.0,
+                "merchant_name": "Credit Immobilier",
+                "product_description": "Credit immobilier"
+            },
+            {
+                "date_to_charge": 10,
+                "amount": 120.0,
+                "charge_frequency_month": 1,
+                "std": 20.0,
+                "merchant_name": "EDF",
+                "product_description": "Facture d'electricite"
+            },
+            {
+                "date_to_charge": 15,
+                "amount": 30.0,
+                "charge_frequency_month": 1,
+                "std": 5.0,
+                "merchant_name": "VEOLIA",
+                "product_description": "Facture d'eau"
+            },
+            {
+                "date_to_charge": 20,
+                "amount": 40.0,
+                "charge_frequency_month": 1,
+                "std": 10.0,
+                "merchant_name": "MAIF",
+                "product_description": "Assurance habitation"
+            },
+            {
+                "date_to_charge": 25,
+                "amount": 250.0,
+                "charge_frequency_month": 1,
+                "std": 50.0,
+                "merchant_name": "Creche",
+                "product_description": "Frais de garde d'enfant"
+            }
+        ],
+        "life_events": [
+            "evolution_de_carriere"
+        ],
+        "car_ownership": "owns_1_car",
+        "spending_patterns": "Spenders: comfortably cover their basic needs and consistently enjoy discretionary purchases, but they save a relatively small portion of their income.",
+        "country": "France"
+    },
+    "transactions": [
+        {
+            "timestamp": "2024-10-24 09:00:00",
+            "merchant_name": "Optique Internationale",
+            "merchant_type": "healthcare",
+            "card_present_or_not": "yes",
+            "amount": 120.4
+        },
+        {
+            "timestamp": "2024-10-24 18:00:00",
+            "merchant_name": "Pharmacie",
+            "merchant_type": "pharmacy",
+            "card_present_or_not": "yes",
+            "amount": 20.71
+        },
+        {
+            "timestamp": "2024-10-25 14:00:00",
+            "merchant_name": "Intermarche",
+            "merchant_type": "grocery",
+            "card_present_or_not": "yes",
+            "amount": 350.67
+        },
+        {
+            "timestamp": "2024-10-26 10:00:00",
+            "merchant_name": "Boulangerie",
+            "merchant_type": "bakery",
+            "card_present_or_not": "yes",
+            "amount": 15.41
+        },
+        {
+            "timestamp": "2024-10-26 11:30:00",
+            "merchant_name": "Artisan Market",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 40.35
+        },
+        {
+            "timestamp": "2024-10-27 10:00:00",
+            "merchant_name": "Vet Clinic",
+            "merchant_type": "veterinary care",
+            "card_present_or_not": "yes",
+            "amount": 600.09
+        },
+        {
+            "timestamp": "2024-10-28 18:00:00",
+            "merchant_name": "Pharmacie",
+            "merchant_type": "pharmacy",
+            "card_present_or_not": "yes",
+            "amount": 20.81
+        },
+        {
+            "timestamp": "2024-10-28 18:30:00",
+            "merchant_name": "Caf\u00e9",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 5.2
+        },
+        {
+            "timestamp": "2024-10-29 19:00:00",
+            "merchant_name": "Decathlon",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 70.51
+        },
+        {
+            "timestamp": "2024-10-30 18:00:00",
+            "merchant_name": "Gardening Store",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 60.5
+        },
+        {
+            "timestamp": "2024-10-31 17:00:00",
+            "merchant_name": "Caf\u00e9",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 10.33
+        },
+        {
+            "timestamp": "2024-11-01 13:00:00",
+            "merchant_name": "Restaurant",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 31.0
+        },
+        {
+            "timestamp": "2024-11-01 16:00:00",
+            "merchant_name": "Florist",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 20.32
+        },
+        {
+            "timestamp": "2024-11-02 10:00:00",
+            "merchant_name": "Intermarche",
+            "merchant_type": "grocery",
+            "card_present_or_not": "yes",
+            "amount": 50.85
+        },
+        {
+            "timestamp": "2024-11-02 11:30:00",
+            "merchant_name": "Boulangerie",
+            "merchant_type": "bakery",
+            "card_present_or_not": "yes",
+            "amount": 10.41
+        },
+        {
+            "timestamp": "2024-11-03 14:00:00",
+            "merchant_name": "Brasserie",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 15.24
+        },
+        {
+            "timestamp": "2024-11-04 18:00:00",
+            "merchant_name": "Pharmacie",
+            "merchant_type": "pharmacy",
+            "card_present_or_not": "yes",
+            "amount": 20.37
+        },
+        {
+            "timestamp": "2024-11-04 19:00:00",
+            "merchant_name": "remboursement carte",
+            "merchant_type": "payment",
+            "card_present_or_not": "no",
+            "amount": -500.0
+        },
+        {
+            "timestamp": "2024-11-05 18:30:00",
+            "merchant_name": "Decathlon",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 120.17
+        },
+        {
+            "timestamp": "2024-11-06 11:00:00",
+            "merchant_name": "Fnac",
+            "merchant_type": "retail",
+            "card_present_or_not": "no",
+            "amount": 250.61
+        },
+        {
+            "timestamp": "2024-11-07 14:00:00",
+            "merchant_name": "Garage Auto",
+            "merchant_type": "car maintenance",
+            "card_present_or_not": "no",
+            "amount": 120.38
+        },
+        {
+            "timestamp": "2024-11-08 12:00:00",
+            "merchant_name": "Fnac",
+            "merchant_type": "retail",
+            "card_present_or_not": "no",
+            "amount": 250.77
+        },
+        {
+            "timestamp": "2024-11-09 10:00:00",
+            "merchant_name": "Carrefour",
+            "merchant_type": "groceries",
+            "card_present_or_not": "yes",
+            "amount": 50.23
+        },
+        {
+            "timestamp": "2024-11-09 12:00:00",
+            "merchant_name": "Total Energies",
+            "merchant_type": "gas/station-service",
+            "card_present_or_not": "yes",
+            "amount": 30.08
+        },
+        {
+            "timestamp": "2024-11-10 11:00:00",
+            "merchant_name": "Amazon",
+            "merchant_type": "online retail",
+            "card_present_or_not": "no",
+            "amount": 15.78
+        },
+        {
+            "timestamp": "2024-11-11 14:00:00",
+            "merchant_name": "Rent-a-Tux",
+            "merchant_type": "formal wear rental",
+            "card_present_or_not": "yes",
+            "amount": 120.1
+        },
+        {
+            "timestamp": "2024-11-12 10:00:00",
+            "merchant_name": "Carrefour",
+            "merchant_type": "groceries",
+            "card_present_or_not": "yes",
+            "amount": 100.74
+        },
+        {
+            "timestamp": "2024-11-13 14:00:00",
+            "merchant_name": "IKEA",
+            "merchant_type": "home goods",
+            "card_present_or_not": "yes",
+            "amount": 90.32
+        },
+        {
+            "timestamp": "2024-11-14 12:30:00",
+            "merchant_name": "Caf\u00e9 de la Paix",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 10.63
+        },
+        {
+            "timestamp": "2024-11-15 00:00:00",
+            "merchant_name": "depassement-credit",
+            "merchant_type": "depassement-credit",
+            "card_present_or_not": "depassement-credit",
+            "amount": 0
+        },
+        {
+            "timestamp": "2024-11-15 19:30:00",
+            "merchant_name": "Le Bistrot",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 25.37
+        },
+        {
+            "timestamp": "2024-11-16 11:00:00",
+            "merchant_name": "Air France",
+            "merchant_type": "airline",
+            "card_present_or_not": "no",
+            "amount": 700.18
+        },
+        {
+            "timestamp": "2024-11-16 12:00:00",
+            "merchant_name": "remboursement carte",
+            "merchant_type": "payment",
+            "card_present_or_not": "no",
+            "amount": -3535.32
+        },
+        {
+            "timestamp": "2024-11-17 10:00:00",
+            "merchant_name": "Cycles et Sports",
+            "merchant_type": "bike shop",
+            "card_present_or_not": "yes",
+            "amount": 750.05
+        },
+        {
+            "timestamp": "2024-11-18 12:30:00",
+            "merchant_name": "Caf\u00e9 de la Paix",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 11.22
+        },
+        {
+            "timestamp": "2024-11-19 19:00:00",
+            "merchant_name": "Ticketmaster",
+            "merchant_type": "entertainment",
+            "card_present_or_not": "no",
+            "amount": 350.92
+        },
+        {
+            "timestamp": "2024-11-20 17:00:00",
+            "merchant_name": "Carrefour",
+            "merchant_type": "grocery",
+            "card_present_or_not": "yes",
+            "amount": 120.72
+        },
+        {
+            "timestamp": "2024-11-20 19:00:00",
+            "merchant_name": "Jardiland",
+            "merchant_type": "garden center",
+            "card_present_or_not": "yes",
+            "amount": 60.99
+        },
+        {
+            "timestamp": "2024-11-21 12:30:00",
+            "merchant_name": "Caf\u00e9 de la Paix",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 9.07
+        },
+        {
+            "timestamp": "2024-11-21 14:00:00",
+            "merchant_name": "Librairie L'\u00e9crit",
+            "merchant_type": "bookstore",
+            "card_present_or_not": "yes",
+            "amount": 40.54
+        },
+        {
+            "timestamp": "2024-11-22 10:00:00",
+            "merchant_name": "Streaming Service",
+            "merchant_type": "subscription",
+            "card_present_or_not": "no",
+            "amount": 180.61
+        },
+        {
+            "timestamp": "2024-11-23 14:00:00",
+            "merchant_name": "Caf\u00e9 des Amis",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 13.46
+        },
+        {
+            "timestamp": "2024-11-24 19:00:00",
+            "merchant_name": "Le Bistrot",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 35.59
+        },
+        {
+            "timestamp": "2024-11-25 17:30:00",
+            "merchant_name": "Pharmacie de la Gare",
+            "merchant_type": "pharmacy",
+            "card_present_or_not": "yes",
+            "amount": 23.59
+        },
+        {
+            "timestamp": "2024-11-25 18:00:00",
+            "merchant_name": "Caf\u00e9 du Coin",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 5.75
+        },
+        {
+            "timestamp": "2024-11-26 12:30:00",
+            "merchant_name": "Bistro Bliss",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 29.22
+        },
+        {
+            "timestamp": "2024-11-26 14:30:00",
+            "merchant_name": "Gift Shop",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 45.2
+        },
+        {
+            "timestamp": "2024-11-26 18:30:00",
+            "merchant_name": "Yoga Studio",
+            "merchant_type": "fitness",
+            "card_present_or_not": "yes",
+            "amount": 15.98
+        },
+        {
+            "timestamp": "2024-11-27 15:00:00",
+            "merchant_name": "Carrefour",
+            "merchant_type": "grocery",
+            "card_present_or_not": "yes",
+            "amount": 350.44
+        },
+        {
+            "timestamp": "2024-11-28 12:00:00",
+            "merchant_name": "Subscription Box Co.",
+            "merchant_type": "retail",
+            "card_present_or_not": "no",
+            "amount": 25.37
+        },
+        {
+            "timestamp": "2024-11-28 18:30:00",
+            "merchant_name": "Community Center",
+            "merchant_type": "recreation",
+            "card_present_or_not": "yes",
+            "amount": 20.03
+        },
+        {
+            "timestamp": "2024-11-29 19:30:00",
+            "merchant_name": "Le Petit Bistro",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 40.12
+        },
+        {
+            "timestamp": "2024-11-29 21:30:00",
+            "merchant_name": "Bar de la Gare",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 15.77
+        },
+        {
+            "timestamp": "2024-11-30 10:00:00",
+            "merchant_name": "Medecin Libre",
+            "merchant_type": "medical",
+            "card_present_or_not": "yes",
+            "amount": 45.13
+        },
+        {
+            "timestamp": "2024-11-30 14:00:00",
+            "merchant_name": "Musee des Beaux-Arts",
+            "merchant_type": "entertainment",
+            "card_present_or_not": "yes",
+            "amount": 12.62
+        },
+        {
+            "timestamp": "2024-12-01 12:00:00",
+            "merchant_name": "Optique Plus",
+            "merchant_type": "medical",
+            "card_present_or_not": "yes",
+            "amount": 120.74
+        },
+        {
+            "timestamp": "2024-12-02 09:00:00",
+            "merchant_name": "Yoga Studio",
+            "merchant_type": "fitness",
+            "card_present_or_not": "yes",
+            "amount": 15.48
+        },
+        {
+            "timestamp": "2024-12-02 10:00:00",
+            "merchant_name": "Caf\u00e9 de la Paix",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 9.23
+        },
+        {
+            "timestamp": "2024-12-02 14:30:00",
+            "merchant_name": "Carrefour",
+            "merchant_type": "grocery",
+            "card_present_or_not": "yes",
+            "amount": 30.51
+        },
+        {
+            "timestamp": "2024-12-03 00:00:00",
+            "merchant_name": "depassement-credit",
+            "merchant_type": "depassement-credit",
+            "card_present_or_not": "depassement-credit",
+            "amount": 0
+        },
+        {
+            "timestamp": "2024-12-03 13:30:00",
+            "merchant_name": "Louvre-Lens",
+            "merchant_type": "entertainment",
+            "card_present_or_not": "yes",
+            "amount": 12.79
+        },
+        {
+            "timestamp": "2024-12-03 15:30:00",
+            "merchant_name": "Librairie Ind\u00e9pendante",
+            "merchant_type": "retail",
+            "card_present_or_not": "yes",
+            "amount": 20.89
+        },
+        {
+            "timestamp": "2024-12-04 10:00:00",
+            "merchant_name": "remboursement carte",
+            "merchant_type": "payment",
+            "card_present_or_not": "no",
+            "amount": -4340.01
+        },
+        {
+            "timestamp": "2024-12-04 19:30:00",
+            "merchant_name": "Le Bistrot",
+            "merchant_type": "dining",
+            "card_present_or_not": "yes",
+            "amount": 30.93
+        },
+        {
+            "timestamp": "charge-off",
+            "merchant_name": "charge-off",
+            "merchant_type": "charge-off",
+            "card_present_or_not": "charge-off",
+            "amount": 0
+        }
+    ],
+    "compte_courant_transactions": [
+        {
+            "timestamp": "2024-10-25 00:00:00",
+            "merchant_name": "Creche",
+            "merchant_type": "Frais de garde d'enfant (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 232.77
+        },
+        {
+            "timestamp": "2024-11-03 00:00:00",
+            "merchant_name": "Credit Immobilier",
+            "merchant_type": "Credit immobilier (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 950.0
+        },
+        {
+            "timestamp": "2024-11-05 00:00:00",
+            "merchant_name": "Netflix",
+            "merchant_type": "Abonnement streaming (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 9.99
+        },
+        {
+            "timestamp": "2024-11-10 00:00:00",
+            "merchant_name": "EDF",
+            "merchant_type": "Facture d'electricite (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 142.69
+        },
+        {
+            "timestamp": "2024-11-12 00:00:00",
+            "merchant_name": "Orange",
+            "merchant_type": "Forfait mobile (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 19.99
+        },
+        {
+            "timestamp": "2024-11-15 00:00:00",
+            "merchant_name": "VEOLIA",
+            "merchant_type": "Facture d'eau (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 31.53
+        },
+        {
+            "timestamp": "2024-11-20 00:00:00",
+            "merchant_name": "MAIF",
+            "merchant_type": "Assurance habitation (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 36.73
+        },
+        {
+            "timestamp": "2024-11-25 00:00:00",
+            "merchant_name": "Creche",
+            "merchant_type": "Frais de garde d'enfant (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 241.07
+        },
+        {
+            "timestamp": "2024-12-03 00:00:00",
+            "merchant_name": "Credit Immobilier",
+            "merchant_type": "Credit immobilier (prelevement SEPA)",
+            "card_present_or_not": "no",
+            "amount": 950.0
+        }
+    ],
+    "trajectory_plans": [
+        {
+            "date": "2024-10-24",
+            "user_prompt": "Today is 2024-10-24, Thursday. Here is a summary of your account information:\n* You did carburant refilling 0 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your yearly eye exam shows your prescription has changed. Options: order new lenses for your current frames (EUR120), get a new pair of glasses from an affordable online retailer (EUR200), buy designer frames from your optometrist (EUR550), or try to get by with your old glasses (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5000.\n* Your running balance: 0.\n* Your available credit: 3500.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I woke up feeling refreshed after a good night's sleep. I started my day with a gentle yoga session at home, followed by a simple breakfast. As I was getting ready for work, I received a reminder about my yearly eye exam results, which showed that my prescription has changed. I decided to order new lenses for my current frames, as it's the most cost-effective option. After work, I stopped by the pharmacy to pick up some contact lenses and then headed home to relax. I spent the evening watching TV and browsing online for some new pottery classes to join. Tomorrow, I plan to go grocery shopping and catch up on some household chores."
+        },
+        {
+            "date": "2024-10-25",
+            "user_prompt": "Today is 2024-10-25, Friday. Here is a summary of your account information:\n* You did carburant refilling 1 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You're tasked with hosting a major holiday dinner this year. Options: ask guests to bring dishes potluck-style (EUR50 for main course), buy all the groceries for a traditional feast (EUR350), get the dinner catered (EUR900), or suggest going to a restaurant instead (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR120.40 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR20.71 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7800.\n* Your running balance: 141.11.\n* Your available credit: 3358.89.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, I'm feeling excited for the weekend. I started my day by responding to a family request to host a major holiday dinner this year. After considering the options, I decided to buy all the groceries for a traditional feast, as it will be a nice opportunity to showcase my culinary skills and spend quality time with my loved ones. I spent the morning browsing recipes and making a shopping list. This afternoon, I'll head to Intermarche to purchase all the necessary ingredients. The rest of the evening will be spent relaxing and watching a movie. Tomorrow, I plan to start preparing some dishes in advance to make the holiday dinner less stressful."
+        },
+        {
+            "date": "2024-10-26",
+            "user_prompt": "Today is 2024-10-26, Saturday. Here is a summary of your account information:\n* You did carburant refilling 2 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR350.67 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 724.55.\n* Your available credit: 2775.45.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I decided to take a break from household chores and spend some time outdoors. I started the day with a yoga session at home, followed by a leisurely walk in the nearby park. As I was strolling, I stumbled upon a local artisan market, where I found a beautiful handmade pottery piece that caught my eye. I also stopped by a nearby boulangerie to pick up some fresh bread and pastries for breakfast. The rest of the day will be spent relaxing and preparing some dishes for the upcoming holiday dinner. I might also squeeze in some time to work on my own pottery project, as I've been meaning to get back to it."
+        },
+        {
+            "date": "2024-10-27",
+            "user_prompt": "Today is 2024-10-27, Sunday. Here is a summary of your account information:\n* You did carburant refilling 3 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your pet suddenly becomes ill and needs to see the vet. Options: emergency exam fee (EUR150), exam plus medication and bloodwork (EUR600), emergency surgery and overnight stay (EUR3500), or try to nurse them at home (not recommended, EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR55.76 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 780.31.\n* Your available credit: 2719.69.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I was planning to spend a relaxing day at home, but my pet suddenly fell ill. I was worried and decided to take them to the vet for an emergency exam. The vet recommended some medication and bloodwork to determine the cause of the illness, so I agreed to the additional treatment. I spent the rest of the day caring for my pet and making sure they're comfortable. I also took some time to catch up on some household chores and prepare for the upcoming week. The evening was spent watching a movie and trying to unwind after a stressful day."
+        },
+        {
+            "date": "2024-10-28",
+            "user_prompt": "Today is 2024-10-28, Monday. Here is a summary of your account information:\n* You did carburant refilling 4 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 2 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR600.09 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1380.4.\n* Your available credit: 2119.6.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, I'm back to my routine after a stressful weekend with my pet's illness. I started the day with a gentle yoga session at home, followed by a simple breakfast. I then headed to work, where I had a busy day with meetings and tasks to catch up on. After work, I stopped by the pharmacy to pick up some medication for my pet and also grabbed a coffee at a nearby caf\u00e9. The evening was spent relaxing and watching TV, trying to unwind after a long day. I also took some time to review my finances and plan for the upcoming holiday dinner, making sure I have everything I need."
+        },
+        {
+            "date": "2024-10-29",
+            "user_prompt": "Today is 2024-10-29, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 5 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 3 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR26.01 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1406.41.\n* Your available credit: 2093.59.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I had a relatively calm day at work, which allowed me to focus on some pending tasks. After work, I decided to stop by the local Decathlon store to buy some new yoga gear, as I've been meaning to upgrade my mat and blocks. I also took some time to browse through the store and found a nice waterproof jacket that I've been looking for. The evening was spent practicing yoga at home and watching a documentary on Netflix. I'm feeling relaxed and ready for the rest of the week."
+        },
+        {
+            "date": "2024-10-30",
+            "user_prompt": "Today is 2024-10-30, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 6 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 4 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You decide to get into gardening. Options: a few indoor plants (EUR60), an outdoor raised garden bed kit (EUR180), a small greenhouse (EUR500), or decide you don't have a green thumb (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR70.51 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1476.92.\n* Your available credit: 2023.08.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I had a busy day at work, but I managed to squeeze in some time to think about my hobbies. I've been wanting to get into gardening for a while now, and I decided to take the plunge. I stopped by a local gardening store and bought a few indoor plants to start with. I'm excited to learn about gardening and see how my plants grow. The evening was spent reading about gardening tips and watching a tutorial on YouTube. I'm looking forward to spending more time on this new hobby and seeing the benefits of having some greenery at home."
+        },
+        {
+            "date": "2024-10-31",
+            "user_prompt": "Today is 2024-10-31, Thursday. Here is a summary of your account information:\n* You did carburant refilling 7 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 5 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR60.50 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1537.42.\n* Your available credit: 1962.58.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I had a relatively calm day at work, which allowed me to focus on some pending tasks. After work, I decided to stop by the local caf\u00e9 to meet a friend and catch up on each other's lives. We had a nice conversation and I enjoyed a cup of coffee and a pastry. The evening was spent relaxing at home and watching a movie. I'm feeling grateful for the simple pleasures in life and looking forward to the weekend. I also took some time to review my finances and plan for the upcoming holiday dinner, making sure I have everything I need."
+        },
+        {
+            "date": "2024-11-01",
+            "user_prompt": "Today is 2024-11-01, Friday. Here is a summary of your account information:\n* Holiday notification: Today is Toussaint.\n* You did carburant refilling 8 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 6 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR10.33 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1547.75.\n* Your available credit: 1952.25.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, is Toussaint, and I'm enjoying a well-deserved day off from work. I started the day by visiting my family's grave and paying my respects. Then, I met up with some friends for a traditional French lunch at a local restaurant. We had a delicious meal and caught up on each other's lives. The afternoon was spent taking a leisurely walk in the nearby park, enjoying the autumn foliage. I also stopped by a nearby florist to buy some flowers for my home. The evening will be spent relaxing and preparing for the weekend."
+        },
+        {
+            "date": "2024-11-02",
+            "user_prompt": "Today is 2024-11-02, Saturday. Here is a summary of your account information:\n* You did carburant refilling 9 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 7 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR61.65 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1599.07.\n* Your available credit: 1900.93.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I decided to do some grocery shopping to restock my pantry and prepare for the upcoming week. I went to the local Intermarche and bought some fresh produce, meat, and dairy products. After shopping, I stopped by the nearby boulangerie to buy some fresh bread and pastries. The afternoon was spent cooking a delicious meal and relaxing at home. I also took some time to tend to my new indoor plants and enjoy the quiet weekend atmosphere."
+        },
+        {
+            "date": "2024-11-03",
+            "user_prompt": "Today is 2024-11-03, Sunday. Here is a summary of your account information:\n* You did carburant refilling 10 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR50.85 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR10.41 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR7567.23.\n* Your running balance: 1660.33.\n* Your available credit: 1839.67.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I decided to take it easy and enjoy a relaxing day at home. I started the day with a yoga session, followed by a leisurely breakfast. Then, I spent some time reading a book and listening to music. In the afternoon, I took a walk in the nearby park and enjoyed the fresh air. I also stopped by a local brasserie to grab a coffee and a snack. The evening will be spent watching a movie and preparing for the upcoming week."
+        },
+        {
+            "date": "2024-11-04",
+            "user_prompt": "Today is 2024-11-04, Monday. Here is a summary of your account information:\n* You did carburant refilling 11 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR25.65 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6617.23.\n* Your running balance: 2625.57.\n* Your available credit: 874.43.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, I had a busy day at work, but I managed to squeeze in some time to think about my finances. I realized that my credit balance is getting a bit high, so I decided to make a payment to bring it down. After work, I stopped by the pharmacy to pick up some medication and then went home to relax. I spent the evening watching TV and planning my upcoming weekend. I'm thinking of going on a hike and exploring some new trails."
+        },
+        {
+            "date": "2024-11-05",
+            "user_prompt": "Today is 2024-11-05, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 12 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 2 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR46.02 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6117.23.\n* Your running balance: 2145.94.\n* Your available credit: 1354.06.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I had a productive day at work, and I was able to finish some pending tasks. After work, I decided to stop by the local Decathlon store to buy some new hiking gear, as I'm planning to go on a hike this weekend. I bought a new backpack and some waterproof shoes. The evening was spent reading about hiking trails and planning my route. I'm excited to explore some new outdoor spots and enjoy the fresh air."
+        },
+        {
+            "date": "2024-11-06",
+            "user_prompt": "Today is 2024-11-06, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 13 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 3 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your back has been hurting from your work-from-home setup. Options: lumbar support pillow (EUR35), new mid-range ergonomic office chair (EUR250), standing desk converter (EUR400), or just keep using pillows (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR120.17 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6107.24.\n* Your running balance: 2276.1.\n* Your available credit: 1223.9.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I had a bit of a rough day due to back pain from my work-from-home setup. I realized that I need to invest in a better ergonomic solution to avoid further discomfort. After considering my options, I decided to purchase a new mid-range ergonomic office chair, as I think it will provide the best support for my back. I ordered it online and it will be delivered soon. I'm looking forward to trying it out and hoping it will make a big difference in my daily work routine. The rest of the day was spent working and taking regular breaks to stretch and move around."
+        },
+        {
+            "date": "2024-11-07",
+            "user_prompt": "Today is 2024-11-07, Thursday. Here is a summary of your account information:\n* You did carburant refilling 14 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 4 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your car's routine maintenance light comes on. Options: oil change (EUR80), oil change with tire rotation (EUR120), full synthetic service with diagnostics (EUR250), or ignore it for now (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a remote payment of EUR250.61 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6107.24.\n* Your running balance: 2526.71.\n* Your available credit: 973.29.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I was driving to work when I noticed that my car's routine maintenance light came on. I knew I had to take care of it to avoid any potential issues. After considering my options, I decided to schedule an oil change with tire rotation, as it seems like the most reasonable and necessary maintenance at this point. I booked an appointment at a local garage and they will take care of it tomorrow. The rest of the day was spent working and preparing for the upcoming weekend. I'm planning to go on a hike on Saturday, so I'm making sure I have everything I need."
+        },
+        {
+            "date": "2024-11-08",
+            "user_prompt": "Today is 2024-11-08, Friday. Here is a summary of your account information:\n* You did carburant refilling 15 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 5 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You're hosting a backyard BBQ. Options: small charcoal grill (EUR50), standard gas grill (EUR250), premium grill (EUR600), or just cook indoors (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a remote payment of EUR120.38 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6107.24.\n* Your running balance: 2647.09.\n* Your available credit: 852.91.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, I'm excited to host a backyard BBQ for my friends and family. I've been thinking about getting a new grill for a while now, and I decided to go for a standard gas grill. It's a bit of an investment, but I think it will be worth it for the quality and convenience it will provide. I ordered it online and it will be delivered tomorrow, just in time for the BBQ. I spent the rest of the day preparing for the event, making a list of things to buy and cleaning up the backyard. I'm looking forward to a fun-filled weekend with good food and great company."
+        },
+        {
+            "date": "2024-11-09",
+            "user_prompt": "Today is 2024-11-09, Saturday. Here is a summary of your account information:\n* You did carburant refilling 16 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 6 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a remote payment of EUR250.77 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6107.24.\n* Your running balance: 2897.86.\n* Your available credit: 602.14.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I woke up early and decided to go for a hike as I had planned earlier in the week. The weather was perfect, and I enjoyed the fresh air and the beautiful scenery. After the hike, I headed back home to prepare for the backyard BBQ I'm hosting this afternoon. I spent some time setting up the new grill and preparing the food. I'm excited to spend the evening with my friends and family, enjoying good food and company. It's been a great day so far, and I'm looking forward to a relaxing evening."
+        },
+        {
+            "date": "2024-11-10",
+            "user_prompt": "Today is 2024-11-10, Sunday. Here is a summary of your account information:\n* You did carburant refilling 0 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 7 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: A new book by your favorite author is out. Options: e-book (EUR14.99), hardcover (EUR28.99), collector's box set (EUR120), or wait for the library version (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR50.23 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR30.08 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR6107.24.\n* Your running balance: 2978.17.\n* Your available credit: 521.83.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I had a relaxing day at home. I spent some time reading and browsing through my favorite bookstores online. I found out that a new book by my favorite author is out, and I couldn't resist buying it. I decided to go for the e-book version, as it's more convenient and affordable. I also took some time to plan my meals for the week and made a list of groceries I need to buy. I'm thinking of going to the market tomorrow to pick up some fresh produce. The rest of the day was spent watching a movie and taking a nap. It's been a quiet and enjoyable day."
+        },
+        {
+            "date": "2024-11-11",
+            "user_prompt": "Today is 2024-11-11, Monday. Here is a summary of your account information:\n* Holiday notification: Today is Armistice.\n* You did carburant refilling 1 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 8 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You receive a last-minute invitation to a formal event. Options: rent an outfit (EUR120), buy a new outfit off the rack (EUR300), buy a designer piece (EUR1100), or politely decline the invitation (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR30.08 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5964.55.\n* Your running balance: 3136.64.\n* Your available credit: 363.36.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, is Armistice Day, and I had the day off from work. I received a last-minute invitation to a formal event, and I was hesitant at first, but then I decided to attend. Since I don't have a suitable outfit, I went to a local store to rent one. I found a nice tuxedo that fit well, and I felt confident and stylish. The rest of the day was spent preparing for the event, and I enjoyed the evening with friends and acquaintances. It was a great opportunity to socialize and have some fun."
+        },
+        {
+            "date": "2024-11-12",
+            "user_prompt": "Today is 2024-11-12, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 2 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 9 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR120.10 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5964.55.\n* Your running balance: 3256.74.\n* Your available credit: 243.26.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I decided to go grocery shopping as I noticed that my fridge was almost empty. I went to Carrefour and bought some fresh produce, meat, and dairy products. I also picked up some household essentials. After shopping, I headed back home and spent some time cooking lunch and organizing my kitchen. The rest of the day was spent working and taking short breaks to stretch and move around. I'm feeling a bit tired, so I'm planning to have a quiet evening at home."
+        },
+        {
+            "date": "2024-11-13",
+            "user_prompt": "Today is 2024-11-13, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 3 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 10 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You get inspired to redecorate the living room. Options: new pillows (EUR90), art and a rug (EUR400), new furniture (EUR850), or decide against it (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR100.74 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5944.56.\n* Your running balance: 3377.47.\n* Your available credit: 122.53.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I was browsing through a home decor magazine and got inspired to redecorate my living room. I've been thinking about giving it a fresh new look for a while now, and I decided to start with some small changes. I went to a local home goods store and bought some new pillows to add a pop of color to the room. I'm planning to rearrange the furniture and add some new decorative pieces over the weekend. It's been a productive day, and I'm feeling excited about the upcoming changes."
+        },
+        {
+            "date": "2024-11-14",
+            "user_prompt": "Today is 2024-11-14, Thursday. Here is a summary of your account information:\n* You did carburant refilling 4 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 11 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR90.32 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5944.56.\n* Your running balance: 3467.79.\n* Your available credit: 32.21.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I had a busy day at work and didn't have much time for personal activities. I did manage to grab a coffee and pastry at a local caf\u00e9 during my lunch break, which was a nice treat. After work, I headed home and spent some time relaxing and unwinding. I'm feeling a bit concerned about my credit balance, so I'm planning to make a payment soon to avoid any interest charges. Tomorrow is almost the end of the week, and I'm looking forward to the weekend."
+        },
+        {
+            "date": "2024-11-15",
+            "user_prompt": "Today is 2024-11-15, Friday. Here is a summary of your account information:\n* You did carburant refilling 5 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 12 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR10.63 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5944.56.\n* Your running balance: 3478.42.\n* Your available credit: 21.58.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, I'm feeling relieved that the week is almost over. I had a productive day at work and managed to finish all my tasks. After work, I met up with some friends at a local restaurant for dinner and we had a great time catching up. I'm planning to make a payment on my credit card over the weekend to free up some credit and avoid any interest charges. The rest of the evening will be spent relaxing and preparing for the weekend."
+        },
+        {
+            "date": "2024-11-16",
+            "user_prompt": "Today is 2024-11-16, Saturday. Here is a summary of your account information:\n* You did carburant refilling 6 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 13 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You decide to finally plan a real vacation. Options: book a long weekend domestic flight (EUR700), book an all-inclusive resort package for a week (EUR2200), book a 10-day multi-city international trip (EUR4500), or opt for a staycation (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR36.0 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR15.78 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5913.03.\n* Your running balance: 3535.32.\n* ATTENTION: You have exceeded your authorized credit limit (depassement-credit). Please submit a payment of EUR3535.32 promptly. This is occurrence 1 of this warning. Continued non-payment can incur additional fees and, under French consumer credit law, may lead to a report to the Banque de France's FICP (Fichier des Incidents de remboursement des Credits aux Particuliers) national credit-incident registry.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I decided to take some time to plan a vacation. I've been feeling overwhelmed with work and daily life, and I think a break is just what I need. After considering my options, I decided to book a long weekend domestic flight. I found a great deal to a beautiful city in France, and I'm excited to explore a new place. I spent the rest of the day researching activities and accommodations, and I'm looking forward to my trip. However, I also realized that I need to make a payment on my credit card to avoid any additional fees and to get back within my authorized credit limit."
+        },
+        {
+            "date": "2024-11-17",
+            "user_prompt": "Today is 2024-11-17, Sunday. Here is a summary of your account information:\n* You did carburant refilling 7 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 14 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You want a new bicycle for commuting and weekend fitness. Options: a used bike from a local marketplace (EUR150), a solid new hybrid bike from a bike shop (EUR750), a high-end carbon fiber road bike (EUR3200), or fix up the old one in your garage (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a remote payment of EUR700.18 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR36.0 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2377.71.\n* Your running balance: 700.18.\n* Your available credit: 2799.82.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I decided to spend some time thinking about my commute and how I can make it more enjoyable. I've been considering getting a new bicycle for a while now, and I think it would be a great way to get some exercise and fresh air. After looking at my options, I decided to purchase a solid new hybrid bike from a local bike shop. I found a great model that fits my needs and budget, and I'm excited to start using it for my daily commute and weekend rides. I spent the rest of the day assembling the bike and taking it for a test ride, and I'm really happy with my purchase."
+        },
+        {
+            "date": "2024-11-18",
+            "user_prompt": "Today is 2024-11-18, Monday. Here is a summary of your account information:\n* You did carburant refilling 8 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 15 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR750.05 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2377.71.\n* Your running balance: 1450.23.\n* Your available credit: 2049.77.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, I had a busy day at work and didn't have much time for personal activities. I did manage to grab a coffee and pastry at a local caf\u00e9 during my lunch break, which was a nice treat. After work, I headed home and spent some time organizing my kitchen and making a list of groceries I need to pick up. I realized that I'm running low on some essentials, so I'll need to make a trip to the store soon. I'm also thinking about making a payment on my credit card to free up some credit and avoid any interest charges."
+        },
+        {
+            "date": "2024-11-19",
+            "user_prompt": "Today is 2024-11-19, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 9 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 16 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your favorite artist announces a concert in your city. Options: one ticket in the upper section (EUR85), two good seats in the lower section (EUR350), VIP package with merchandise (EUR950), or listen to their albums at home (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR11.22 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2377.71.\n* Your running balance: 1461.45.\n* Your available credit: 2038.55.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I was excited to hear that my favorite artist is coming to town for a concert. I've been a fan for years and I couldn't miss the opportunity to see them live. After considering my options, I decided to splurge a bit and buy two good seats in the lower section. I'm planning to invite a friend to join me, and I think it will be a great experience for both of us. I spent the rest of the day listening to their music and getting pumped up for the concert. I also made a mental note to pick up some groceries on my way home from work tomorrow, as I'm running low on some essentials."
+        },
+        {
+            "date": "2024-11-20",
+            "user_prompt": "Today is 2024-11-20, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 10 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 17 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You decide to get into gardening. Options: a few indoor plants (EUR60), an outdoor raised garden bed kit (EUR180), a small greenhouse (EUR500), or decide you don't have a green thumb (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a remote payment of EUR350.92 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR11.22 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2377.71.\n* Your running balance: 1812.37.\n* Your available credit: 1687.63.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I had a busy day at work and then headed to the grocery store to pick up some essentials. I've been putting it off for a while, but I finally had some time to stock up on food and other necessities. After grocery shopping, I started thinking about my hobbies and how I can make my free time more enjoyable. I've always been interested in gardening, so I decided to start small and buy a few indoor plants. I think it will be a great way to relax and bring some greenery into my home. I spent the rest of the evening reading about gardening and planning where I'll put my new plants."
+        },
+        {
+            "date": "2024-11-21",
+            "user_prompt": "Today is 2024-11-21, Thursday. Here is a summary of your account information:\n* You did carburant refilling 11 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR120.72 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. PSD2 note: a contactless payment of EUR60.99 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2340.98.\n* Your running balance: 2030.81.\n* Your available credit: 1469.19.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I had a relatively quiet day at work and decided to use my lunch break to grab a coffee and do some shopping. I walked around the city and stumbled upon a small bookstore that I hadn't noticed before. I ended up buying a few books that caught my attention, and I'm looking forward to reading them over the weekend. After work, I headed home and spent some time organizing my new plants and reading about gardening. I'm feeling relaxed and enjoying the calm atmosphere of my home."
+        },
+        {
+            "date": "2024-11-22",
+            "user_prompt": "Today is 2024-11-22, Friday. Here is a summary of your account information:\n* You did carburant refilling 12 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: One of your streaming services announces a price hike. Options: accept the new price (EUR17/mo), downgrade to a plan with ads (EUR11/mo), switch to an annual plan (EUR180/yr), or cancel the subscription (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR49.61 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2340.98.\n* Your running balance: 2080.42.\n* Your available credit: 1419.58.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, I received an email from one of my streaming services announcing a price hike. I was a bit surprised by the increase, but I still enjoy using the service and don't want to give it up. After considering my options, I decided to switch to an annual plan, which will save me some money in the long run. I think it's a good investment, and I'm looking forward to continuing to use the service without ads. I spent the rest of the day catching up on some work and preparing for the weekend. I'm planning to go for a bike ride on Saturday and attend the concert on Sunday, so I'm excited for a fun and relaxing weekend."
+        },
+        {
+            "date": "2024-11-23",
+            "user_prompt": "Today is 2024-11-23, Saturday. Here is a summary of your account information:\n* You did carburant refilling 13 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 2 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a remote payment of EUR180.61 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR49.61 used, 2/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR2340.98.\n* Your running balance: 2261.03.\n* Your available credit: 1238.97.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I decided to take advantage of the nice weather and go for a bike ride. I've been enjoying my new bike and wanted to explore some new trails. I packed a small lunch and headed out to the nearby park, where I spent a few hours riding and enjoying the scenery. After my ride, I stopped at a local caf\u00e9 to grab a coffee and snack. I'm feeling refreshed and energized after my ride, and I'm looking forward to a relaxing evening at home."
+        },
+        {
+            "date": "2024-11-24",
+            "user_prompt": "Today is 2024-11-24, Sunday. Here is a summary of your account information:\n* You did carburant refilling 14 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 3 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR63.07 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5140.98.\n* Your running balance: 2274.49.\n* Your available credit: 1225.51.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I attended the concert of my favorite artist, which I had been looking forward to all week. The concert was amazing, and I had a great time singing along to the songs. After the concert, I met up with some friends at a nearby restaurant to grab some dinner and discuss the show. We had a great time chatting and laughing together, and I'm so glad I got to share the experience with them. Now I'm heading home to relax and unwind after a fun-filled evening."
+        },
+        {
+            "date": "2024-11-25",
+            "user_prompt": "Today is 2024-11-25, Monday. Here is a summary of your account information:\n* You did carburant refilling 15 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 4 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR98.66 used, 4/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR5140.98.\n* Your running balance: 2310.08.\n* Your available credit: 1189.92.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, I had a busy day at work and didn't have much time for leisure activities. I did manage to stop by a pharmacy on my way home to pick up some essentials, and I also grabbed a coffee at a caf\u00e9 nearby. I'm feeling a bit tired after the busy weekend, so I'm looking forward to a quiet evening at home. I might do some yoga or read a book to unwind."
+        },
+        {
+            "date": "2024-11-26",
+            "user_prompt": "Today is 2024-11-26, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 16 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 5 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR5.75 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the cumulative/consecutive cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 2580.49.\n* Your available credit: 919.51.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I decided to take a break from work and meet a friend for lunch at a new restaurant in town. We tried some delicious dishes and caught up on each other's lives. After lunch, I did some shopping at a nearby store, picking up a few gifts for upcoming birthdays. I'm feeling productive and social after a nice day out. This evening, I'm planning to attend a yoga class to unwind and relax."
+        },
+        {
+            "date": "2024-11-27",
+            "user_prompt": "Today is 2024-11-27, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 17 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 6 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You're tasked with hosting a major holiday dinner this year. Options: ask guests to bring dishes potluck-style (EUR50 for main course), buy all the groceries for a traditional feast (EUR350), get the dinner catered (EUR900), or suggest going to a restaurant instead (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR90.4 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 2670.89.\n* Your available credit: 829.11.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I started making plans for the upcoming holiday dinner that I'm hosting. I decided to buy all the groceries for a traditional feast, as I want to make sure everything is perfect for my guests. I spent the afternoon making a list of all the ingredients I need and heading to the store to buy them. I'm feeling a bit stressed about the cost, but I think it will be worth it to have a delicious and memorable meal. This evening, I'm planning to start preparing some of the dishes that can be made ahead of time."
+        },
+        {
+            "date": "2024-11-28",
+            "user_prompt": "Today is 2024-11-28, Thursday. Here is a summary of your account information:\n* You did carburant refilling 18 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You see an ad for a curated subscription box that piques your interest. Options: try a single box (EUR25), sign up for a 3-month subscription (EUR70), get the premium annual subscription (EUR250), or close the ad (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* PSD2 note: a contactless payment of EUR350.44 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR0.0 used, 0/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3021.33.\n* Your available credit: 478.67.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Thursday, I was browsing online and saw an ad for a curated subscription box that caught my eye. I've been interested in trying out new products and discovering new brands, so I decided to try a single box to see what it's like. I'm looking forward to receiving the box and exploring the different items inside. This evening, I'm planning to attend a pottery class at the local community center, where I can relax and express my creativity."
+        },
+        {
+            "date": "2024-11-29",
+            "user_prompt": "Today is 2024-11-29, Friday. Here is a summary of your account information:\n* You did carburant refilling 19 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR20.03 used, 1/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3066.73.\n* Your available credit: 433.27.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Friday, I'm looking forward to the weekend and decided to treat myself to a nice dinner at a local restaurant. I've been working hard all week and want to unwind with a good meal and some relaxing atmosphere. After dinner, I might meet up with friends for a drink or two to catch up and socialize. It's been a long week, and I'm ready to take it easy and enjoy the weekend."
+        },
+        {
+            "date": "2024-11-30",
+            "user_prompt": "Today is 2024-11-30, Saturday. Here is a summary of your account information:\n* You did carburant refilling 20 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 2 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: You receive a bill for a doctor's fee that exceeds the standard Securite Sociale reimbursement rate (depassement d'honoraires). Options: pay the excess fee (EUR45), pay for the prescribed medication your mutuelle doesn't fully cover as well (EUR125), pay for follow-up lab work (EUR450), or call your mutuelle to check your reimbursement rights (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR75.92 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3122.62.\n* Your available credit: 377.38.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Saturday, I received a bill for a doctor's fee that exceeded the standard Securite Sociale reimbursement rate. I decided to pay the excess fee of EUR45, as I want to take care of my health and don't want to accumulate any more medical expenses. After paying the bill, I went for a walk in the nearby park to clear my mind and get some fresh air. This afternoon, I'm planning to visit a local art exhibition at the museum, which I've been looking forward to all week. I'm excited to see the new artwork and learn more about the artists."
+        },
+        {
+            "date": "2024-12-01",
+            "user_prompt": "Today is 2024-12-01, Sunday. Here is a summary of your account information:\n* You did carburant refilling 21 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 3 days ago. A normal frequency will be 1x per 1-2 weeks.\n* A random event occurs: Your yearly eye exam shows your prescription has changed. Options: order new lenses for your current frames (EUR120), get a new pair of glasses from an affordable online retailer (EUR200), buy designer frames from your optometrist (EUR550), or try to get by with your old glasses (EUR0). Please make your decision based on your user and financial persona. You must respond to this in your trajectory plan and transactions.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR133.67 used, 5/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3180.37.\n* Your available credit: 319.63.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Sunday, I had my yearly eye exam and found out that my prescription has changed. I decided to order new lenses for my current frames, as it's the most cost-effective option and I'm happy with my current glasses. I spent the rest of the day relaxing at home, catching up on some reading and watching a movie. This evening, I'm planning to cook a simple dinner and prepare for the upcoming week. I might also do some yoga or meditation to unwind and recharge."
+        },
+        {
+            "date": "2024-12-02",
+            "user_prompt": "Today is 2024-12-02, Monday. Here is a summary of your account information:\n* You did carburant refilling 22 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 4 days ago. A normal frequency will be 1x per 1-2 weeks.\n* PSD2 note: a contactless payment of EUR120.74 required Strong Customer Authentication (PIN or bank app confirmation) because it was over the per-transaction cap. Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR0.0 used, 0/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3301.11.\n* Your available credit: 198.89.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Monday, I'm back to my usual routine after a relaxing weekend. I started the day with a yoga class at the local studio, followed by a quick breakfast at a nearby caf\u00e9. I spent the morning working on some projects and responding to emails. This afternoon, I'm planning to meet a friend for coffee and catch up on each other's lives. I might also do some shopping for a few essentials, like groceries or household items."
+        },
+        {
+            "date": "2024-12-03",
+            "user_prompt": "Today is 2024-12-03, Tuesday. Here is a summary of your account information:\n* You did carburant refilling 23 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 0 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR55.22 used, 3/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR4899.91.\n* Your running balance: 3356.33.\n* Your available credit: 143.67.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Tuesday, I decided to take a break from work and visit the Louvre-Lens museum to see the new temporary exhibition. I've been wanting to check it out for a while, and I had some free time in the afternoon. After the museum, I walked around the city and stumbled upon a small, independent bookstore. I went inside and browsed through the shelves, discovering some new authors and titles. I ended up buying a book that caught my eye, and I'm looking forward to reading it soon."
+        },
+        {
+            "date": "2024-12-04",
+            "user_prompt": "Today is 2024-12-04, Wednesday. Here is a summary of your account information:\n* You did carburant refilling 24 days ago. A normal frequency will be 1x per 2-4 weeks.\n* You did grocery shopping 1 days ago. A normal frequency will be 1x per 1-2 weeks.\n* Contactless payments are exempt from authentication up to EUR50/tap and EUR150 cumulative (currently EUR88.9 used, 5/5 consecutive taps); online/remote payments are exempt up to EUR30 and EUR100 cumulative (currently EUR25.37 used, 1/5 consecutive). Beyond these, authentication is required before the payment can go through.\n* Your current compte courant balance is EUR3949.91.\n* Your running balance: 4340.01.\n* ATTENTION: You have exceeded your authorized credit limit (depassement-credit). Please submit a payment of EUR4340.01 promptly. This is occurrence 2 of this warning. Continued non-payment can incur additional fees and, under French consumer credit law, may lead to a report to the Banque de France's FICP (Fichier des Incidents de remboursement des Credits aux Particuliers) national credit-incident registry.\nRemember the 200-word trajectory plan shall balance routine activities with novel experiences, and balance work with rest. Avoid repetitive activities and vary the character's routine to make their week feel more natural. The transactions must closely align the trajectory plan.",
+            "trajectory_plan": "Today, Wednesday, I realized I need to address the issue with my credit limit. I've been putting off dealing with my finances, but I know I need to take care of it ASAP. I decided to make a payment to bring my balance back in check. After taking care of that, I felt a sense of relief and decided to treat myself to a nice dinner at a nearby restaurant. I've been working hard and deserve a break. This evening, I'm planning to relax and watch a movie, trying to unwind and forget about my financial worries."
+        }
+    ]
+}

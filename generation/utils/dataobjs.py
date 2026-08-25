@@ -38,9 +38,19 @@ class UserPersona:
     age: int
     marital_status: str
     education_level: str
-    bachelors_field: str
     occupation: str
-    
+    bachelors_field: str = None
+    # Fields present on personas sourced from nvidia/Nemotron-Personas-<country>
+    # datasets (e.g. the French pipeline), absent from the original US personas.
+    uuid: str = None
+    cultural_background: str = None
+    skills_and_expertise: str = None
+    hobbies_and_interests: str = None
+    household_type: str = None
+    commune: str = None
+    departement: str = None
+    country: str = "USA"
+
     def asdict(self):
         return asdict(self)
 
@@ -89,6 +99,7 @@ class UserFinancialProfile:
     life_events: List[str]
     car_ownership: str
     spending_patterns: str
-    
+    country: str = "USA"
+
     def asdict(self):
         return asdict(self)

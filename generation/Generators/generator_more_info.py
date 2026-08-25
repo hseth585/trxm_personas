@@ -55,7 +55,7 @@ class GeneratorMoreInfoDspy(dspy.Signature):
 3) minimum_payment, which induces interest."""
     )
     subscriptions: ListOfSubscriptionsField = dspy.OutputField(
-        desc="""A dictionary of fixed recurring subscriptions. This can include e.g. Amazon, Netflix, Xfinity, Spotify, AT&T, etc.."""
+        desc="""A dictionary of fixed recurring subscriptions, using merchants appropriate to the user's country (e.g. Netflix, Spotify, Orange, EDF Mobile, AT&T, Xfinity, etc., depending on where the user lives)."""
     )
     recurring_variable_bills: ListOfSubscriptionsField = dspy.OutputField(
         desc="""A dictionary of recurring bills with variable amounts, such as utility bill, water bill, property taxes, home or car insurance, etc.."""
@@ -73,7 +73,8 @@ class GeneratorMoreInfoDspy(dspy.Signature):
 class GeneratorMoreInfo:
     def __init__(self, cfg):
         self.scorer = dspy.ChainOfThought(GeneratorMoreInfoDspy)
-        self.examples = self.load_training_samples("Generators/fewshot_examples")
+        fewshot_examples_path = cfg.experiment.get("fewshot_examples_path", "Generators/fewshot_examples")
+        self.examples = self.load_training_samples(fewshot_examples_path)
         if cfg.experiment.name == "generate_more_info":
             choices = [
                 "Spenders: comfortably cover their basic needs and consistently enjoy discretionary purchases, but they save a relatively small portion of their income.",
@@ -99,7 +100,9 @@ class GeneratorMoreInfo:
                 user_financial_profile["subscriptions"] = [s.asdict() for s in user_financial_profile["subscriptions"]]
                 user_financial_profile["recurring_variable_bills"] = [s.asdict() for s in user_financial_profile["recurring_variable_bills"]]
                 user_financial_profile["spending_patterns"] = str(np.random.choice(choices))
-                user_financial_profile["credit_limit"] = user_financial_profile["credit_limit"] + 4000
+                credit_limit_offset = cfg.experiment.get("credit_limit_offset", 4000)
+                user_financial_profile["credit_limit"] = user_financial_profile["credit_limit"] + credit_limit_offset
+                user_financial_profile["country"] = cfg.experiment.get("country", "USA")
                 new_data.append({
                     "user_persona": user_persona,
                     "user_financial_profile": user_financial_profile

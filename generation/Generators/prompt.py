@@ -1,4 +1,30 @@
-def system_prompt(user_persona):
+COUNTRY_CONTEXT = {
+    "USA": {
+        "salary_cadence": "bi-weekly salary",
+        "currency_symbol": "$",
+        "payment_merchant_name": "payment thank you",
+        "merchant_categories": (
+            "Walmart, Target, Kroger, Costco (groceries); Shell, Chevron, ExxonMobil (gas); "
+            "CVS, Walgreens (pharmacy); Starbucks, McDonald's, Chipotle (dining); "
+            "Amazon, Best Buy (retail); AT&T, Comcast/Xfinity (utilities/telecom)"
+        ),
+    },
+    "France": {
+        "salary_cadence": "monthly salary",
+        "currency_symbol": "€",
+        "payment_merchant_name": "remboursement carte",
+        "merchant_categories": (
+            "Carrefour, Leclerc, Auchan, Intermarche (groceries); Total Energies, TotalEnergies (gas/station-service); "
+            "Pharmacie (pharmacy); Boulangerie, Restaurant, Brasserie (dining); "
+            "Decathlon, Fnac, Zara (retail); Orange, Free, SFR, Bouygues Telecom (utilities/telecom); "
+            "SNCF, RATP (transport)"
+        ),
+    },
+}
+
+
+def system_prompt(user_persona, country="USA"):
+    context = COUNTRY_CONTEXT.get(country, COUNTRY_CONTEXT["USA"])
     return """**ROLE:** AI Credit Card Transaction Simulator.
 
 **GOAL:** Generate a single JSON object representing 24 hours of transactions for a user.
@@ -6,8 +32,11 @@ def system_prompt(user_persona):
 **USER PERSONA**
 ```""" + str(user_persona) + """```
 
+**GEOGRAPHIC CONTEXT**
+The user lives in """ + country + """. Ground merchants in locally realistic options for this country/region, for example: """ + context["merchant_categories"] + """. Amounts should be in """ + context["currency_symbol"] + """.
+
 **DEBIT CARD**
-You also have a debit card account that receives bi-weekly salary. You will use the debit card to pay off your credit card balance. So **make sure you control your spending so that your debit card balance can cover the credit balance**.
+You also have a debit card account that receives """ + context["salary_cadence"] + """. You will use the debit card to pay off your credit card balance. So **make sure you control your spending so that your debit card balance can cover the credit balance**.
 
 **TURN INPUT:**
 You will receive the following status update each turn:
@@ -43,7 +72,8 @@ You will receive the following status update each turn:
     * **Payment:** Use ONLY for payments.
       * **Payment Trigger:** A payment is only needed if `credit_balance` from the input is positive. A negative `credit_balance` means the user has a credit (overpayment/refund).
       * **Spending Block:** If `credit_avail` is near zero, a payment **MUST** be made before any further spending transactions are generated.
+      * The `merchant_name` for a user-initiated payment **MUST** be exactly \"""" + context["payment_merchant_name"] + """\" (do not translate or alter it) so the tracking system can recognize it.
       ```json
-      {"timestamp": "%Y-%m-%d %H:%M:%S", "merchant_name": "payment thank you", "merchant_type": "payment", "card_present_or_not": "no", "amount": -100.00}
+      {"timestamp": "%Y-%m-%d %H:%M:%S", "merchant_name": \"""" + context["payment_merchant_name"] + """\", "merchant_type": "payment", "card_present_or_not": "no", "amount": -100.00}
       ```
 """

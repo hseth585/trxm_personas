@@ -6,8 +6,12 @@ from datetime import datetime, timedelta
 from dateutil.rrule import rrule, MONTHLY
 from bisect import bisect_left
 from utils.dataobjs import UserPersona, UserFinancialProfile, Transaction
+from Generators.prompt import COUNTRY_CONTEXT
 
 FORMAT_CODE = "%Y-%m-%d %H:%M:%S"
+# merchant_name substrings that identify a credit-card payment transaction, across all
+# countries prompt.py knows about (e.g. "payment thank you", "remboursement carte").
+PAYMENT_MERCHANT_NAMES = [ctx["payment_merchant_name"] for ctx in COUNTRY_CONTEXT.values()]
 
 class Rule:
     def __init__(self, user_financial_profile):
@@ -268,7 +272,7 @@ class DebitCard(Rule):
             self.balance += self.salary
             self.salary_arrives_in_n_days = 14
         for transaction in transactions:
-            if "payment" in transaction.merchant_name:
+            if any(name in transaction.merchant_name for name in PAYMENT_MERCHANT_NAMES):
                 self.balance -= abs(transaction.amount)
             self.balance = round(self.balance, 2)
     def prompt_text(self, **kwargs):
@@ -309,7 +313,7 @@ class GenerationTracker:
         user_persona["payment_habit"] = self.user_financial_profile.payment_habit
         user_persona["car_ownership"] = self.user_financial_profile.car_ownership
         user_persona["spending_patterns"] = self.user_financial_profile.spending_patterns
-        return system_prompt(user_persona)
+        return system_prompt(user_persona, country=self.user_persona.country)
     
     def get_running_user_prompt(self):
         today_str = self.today.strftime("%Y-%m-%d")

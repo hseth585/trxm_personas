@@ -8,8 +8,8 @@ user_id: 0
 context_days: 7
 
 model:
-  model_id: "../70B"
-  tensor_parallel_size: 8
+  model_id: "/root/models/70B"
+  tensor_parallel_size: 4
 
 data:
   persona_path: "./personas/nemotron_persona"

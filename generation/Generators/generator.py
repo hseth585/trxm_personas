@@ -4,6 +4,7 @@ import multiprocessing
 from utils.dataobjs import UserPersona, UserFinancialProfile, Transaction
 from tqdm import tqdm
 from Generators.generation_tracker import GenerationTracker
+from Generators.generation_tracker_fr import GenerationTrackerFR
 
 class Generator:
     def __init__(self, cfg):
@@ -37,7 +38,8 @@ class Generator:
             if not os.path.exists(savepath):
                 os.system(f"mkdir -p {savepath}")
                 
-            tracker = GenerationTracker(user_persona, user_financial_profile, self.cfg)
+            tracker_cls = GenerationTrackerFR if user_persona.country == "France" else GenerationTracker
+            tracker = tracker_cls(user_persona, user_financial_profile, self.cfg)
             conversations = [
                 {"role": "system", "content": tracker.get_system_prompt()},
                 {"role": "user", "content": tracker.get_running_user_prompt()},

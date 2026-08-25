@@ -17,16 +17,18 @@ def run_experiment(cfg: DictConfig) -> None:
         
     elif task_name == "server":
         command = [
-            "python",
-            "-m", "vllm.entrypoints.openai.api_server",
+            "vllm", "serve", cfg.model.model_id,
             "--host", cfg.host,
             "--port", str(cfg.port),
-            "--model", cfg.model.model_id,
             "--tensor-parallel-size", str(cfg.model.tensor_parallel_size),
             "--trust-remote-code"
         ]
         command = " ".join(command)
-        os.system(command)
+        # Some NVIDIA base images set TRITON_PTXAS_PATH to a system CUDA toolkit's ptxas
+        # that can be a different (newer) version than the one pinned in requirements.txt,
+        # which breaks triton's PTX version check. Unset it so triton falls back to its
+        # own bundled, version-matched ptxas.
+        os.system(f"env -u TRITON_PTXAS_PATH {command}")
         
     elif task_name == "postprocess":
         PostProcessor(cfg)
